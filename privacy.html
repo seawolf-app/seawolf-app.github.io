@@ -150,6 +150,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <article lang="en" data-lang="en">
 <h1>Privacy Policy</h1>
 <p class="date">Effective date: 25 November 2026 · Applies to the Sea Wolf app for Android (app.seawolf.logbook)</p>
+<p class="upd"><b>What changed on 1 December 2026 (version 0.3.24):</b> section 3b — a seafarer’s question can become the “Question of the day”; section 3d — a small copy of your Card photo goes to your colleagues, and removing a colleague now ends the link for both of you.</p>
 <p class="upd"><b>What changed on 30 November 2026 (version 0.3.19):</b> section 3d — files and reactions in messages with colleagues.</p>
 <p class="upd"><b>What changed on 28 November 2026 (version 0.3.15):</b> section 3d — photos in messages, a colleague’s name, rank and vessel kept up to date, invitations by a link or a code.</p>
 <p class="upd"><b>What changed on 27 November 2026 (version 0.3.10):</b> new section 3d “Colleagues and messages”.</p>
@@ -213,6 +214,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <h2 id="questions-en">3b. Seafarers’ questions (version 0.3.0 and later)</h2>
 <ul>
 <li>A question you ask on the “Ask” screen is published in the seafarers’ feed together with the AI answer and is visible to all Sea Wolf users. The app tells you this before you send. Answers you post to other seafarers’ questions are public in the same way.</li>
+<li>A seafarer’s question that nobody has answered yet may be chosen as the “Question of the day” and pinned at the top of the feed for all users — still with only the rank and vessel type, never the name.</li>
 <li>Your name is never shown — only your rank and vessel type. Your whole years of sea service (counted on the phone from your sea service records; the records themselves are not sent) go to our server. They decide which answers are added to the AI’s shared knowledge and who receives reminders, and they may be shown next to your answers.</li>
 <li>Before publishing, the text is checked automatically; phone numbers, e-mail addresses, names and document numbers are hidden. Location and other metadata are removed from attached photos on our server.</li>
 <li>Questions and answers are translated automatically into each reader’s language by the AI service Anthropic, as described in section 3a.</li>
@@ -239,10 +241,10 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <li>For the notification of a new message your phone opens the message itself; its text is not sent to anyone.</li>
 <li>Photos in messages are encrypted just like messages: our server only passes them on encrypted and deletes each one as soon as it is delivered. The server only counts how many photos you sent in a day (no more than 30).</li>
 <li>Files in messages (documents from Sea Wolf or files from your phone, up to 10 MB) are encrypted on your phone with a separate key that goes to your colleague only inside an encrypted message. Our server keeps the encrypted file for 30 days, cannot read it and gives it only to your colleague when they tap “download”. The server only counts how many files you sent in a day (no more than 30). “Delete my data on the server” deletes your files too. Reactions to messages are sent encrypted the same way.</li>
-<li>The name, rank and vessel from your Card are sent to your colleagues automatically in an encrypted message, so that they have your current details.</li>
+<li>The name, rank and vessel from your Card are sent to your colleagues automatically in an encrypted message, so that they have your current details. A small copy of the photo from your Card is sent to them the same way.</li>
 <li>When you invite a colleague by a link or a code, your visiting card is stored on our server together with the code. Once the colleague accepts, only your name stays on the server and the rest is wiped; if nobody accepts, the card is wiped after 30 days. Anyone who knows the code can see the card, so send it only to the person you invite. “Delete my data on the server” also deletes your invitations.</li>
 <li>Only you see the “Your colleague” mark on questions and answers in the feed.</li>
-<li>“Delete my data on the server” also deletes your colleague requests and any cards or messages still waiting on the server. Removing a colleague deletes the conversation with him on your phone.</li>
+<li>“Delete my data on the server” also deletes your colleague requests and any cards or messages still waiting on the server. Removing a colleague deletes the conversation with him on your phone. Since version 0.3.24, removing a colleague also ends the link on our server for both of you: visiting cards, keys, messages and files still waiting there are deleted, the colleague can no longer write to you and sees “You are no longer colleagues”. Your visiting card and your earlier conversation stay on his phone. For 30 days the server keeps a note of who removed whom, so that the removed person cannot send you a new request.</li>
 </ul>
 <h2>4. Backups, sharing and handover</h2>
 <p>Backups are files that you create and keep yourself; they are encrypted (AES-256) with a password you choose. When you share your card, CV, a contact file, a handover file or a backup, the file goes only where you send it. The developer never receives these files.</p>
@@ -261,6 +263,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <h1>Политика конфиденциальности</h1>
 <p class="date">Действует с 25 ноября 2026 г. · Для приложения Sea Wolf для Android (app.seawolf.logbook)</p>
 <p class="note">Перевод для удобства. При расхождении действует английская версия.</p>
+<p class="upd"><b>Что изменилось 1 декабря 2026 г. (версия 0.3.24):</b> в разделе 3b — вопрос моряка может стать «Вопросом дня»; в разделе 3d — коллегам уходит уменьшенная копия фото из Карточки, а удаление коллеги теперь прерывает связь у обоих.</p>
 <p class="upd"><b>Что изменилось 30 ноября 2026 г. (версия 0.3.19):</b> в разделе 3d — файлы и реакции в переписке с коллегами.</p>
 <p class="upd"><b>Что изменилось 28 ноября 2026 г. (версия 0.3.15):</b> в разделе 3d — фото в переписке, имя, должность и судно коллег обновляются сами, приглашения по ссылке или коду.</p>
 <p class="upd"><b>Что изменилось 27 ноября 2026 г. (версия 0.3.10):</b> новый раздел 3d «Коллеги и переписка».</p>
@@ -324,6 +327,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <h2 id="questions-ru">3b. Вопросы моряков (версия 0.3.0 и новее)</h2>
 <ul>
 <li>Вопрос, который вы задаёте на экране «Спросить», публикуется в ленте моряков вместе с ответом ИИ и виден всем пользователям Sea Wolf. Приложение предупреждает об этом до отправки. Ваши ответы на вопросы других моряков так же видны всем.</li>
+<li>Вопрос моряка, на который ещё никто не ответил, может быть выбран «Вопросом дня» и закреплён вверху ленты для всех пользователей — по-прежнему только с должностью и типом судна, без имени.</li>
 <li>Ваше имя не показывается никогда — только должность и тип судна. На наш сервер передаётся ваш стаж в полных годах (считается на телефоне по записям стажа; сами записи не передаются). По нему решается, какие ответы попадают в общие знания ИИ и кому приходят напоминания; он может показываться рядом с вашими ответами.</li>
 <li>Перед публикацией текст проверяется автоматически: номера телефонов, адреса почты, имена и номера документов скрываются. С приложенных фото наш сервер удаляет местоположение и другие метаданные.</li>
 <li>Вопросы и ответы автоматически переводятся на язык читателя ИИ-сервисом Anthropic, как описано в разделе 3a.</li>
@@ -350,10 +354,10 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <li>Для уведомления о новом сообщении ваш телефон сам расшифровывает его; текст никуда не отправляется.</li>
 <li>Фото в переписке шифруются так же, как сообщения: наш сервер только передаёт их зашифрованными и удаляет каждое сразу после доставки. Сервер считает лишь, сколько фото вы отправили за сутки (не больше 30).</li>
 <li>Файлы в переписке (документы из Sea Wolf или файлы с телефона, до 10 МБ) шифруются на вашем телефоне отдельным ключом, который уходит коллеге только внутри зашифрованного сообщения. Наш сервер хранит файл зашифрованным 30 дней, не может его прочитать и отдаёт только вашему коллеге, когда тот сам нажмёт «скачать». Сервер считает лишь, сколько файлов вы отправили за сутки (не больше 30). «Удалить мои данные на сервере» удаляет и ваши файлы. Реакции на сообщения передаются так же зашифрованно.</li>
-<li>Имя, должность и судно из вашей Карточки сами уходят вашим коллегам зашифрованным сообщением, чтобы у них были ваши свежие данные.</li>
+<li>Имя, должность и судно из вашей Карточки сами уходят вашим коллегам зашифрованным сообщением, чтобы у них были ваши свежие данные. Так же им уходит уменьшенная копия фото из вашей Карточки.</li>
 <li>Если вы приглашаете коллегу ссылкой или кодом, ваша визитка хранится на нашем сервере вместе с кодом. Когда коллега принял приглашение, на сервере остаётся только ваше имя, остальное стирается; если никто не принял — визитка стирается через 30 дней. Кто знает код, увидит визитку, поэтому отправляйте его только тому, кого приглашаете. «Удалить мои данные на сервере» удаляет и ваши приглашения.</li>
 <li>Отметку «Ваш коллега» на вопросах и ответах в ленте видите только вы.</li>
-<li>«Удалить мои данные на сервере» удаляет и ваши запросы в коллеги, и визитки или сообщения, ещё ждущие на сервере. Удаление коллеги удаляет переписку с ним на вашем телефоне.</li>
+<li>«Удалить мои данные на сервере» удаляет и ваши запросы в коллеги, и визитки или сообщения, ещё ждущие на сервере. Удаление коллеги удаляет переписку с ним на вашем телефоне. С версии 0.3.24 удаление коллеги прерывает связь и на нашем сервере — у вас обоих: визитки, ключи, сообщения и файлы, ещё ждущие там, удаляются, коллега больше не может вам писать и видит «Вы больше не коллеги». Ваша визитка и прежняя переписка остаются на его телефоне. 30 дней сервер хранит отметку о том, кто кого удалил, чтобы удалённый не мог прислать вам новый запрос.</li>
 </ul>
 <h2>4. Резервные копии и передача</h2>
 <p>Резервные копии — это файлы, которые вы создаёте и храните сами; они зашифрованы (AES-256) паролем, который выбираете вы. Когда вы отправляете карточку, CV, файл контакта, файл передачи дел или копию, файл уходит только туда, куда вы его отправили. Разработчик эти файлы не получает.</p>
@@ -372,6 +376,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <h1>Політика конфіденційності</h1>
 <p class="date">Діє з 25 листопада 2026 р. · Для застосунку Sea Wolf для Android (app.seawolf.logbook)</p>
 <p class="note">Переклад для зручності. У разі розбіжностей діє англійська версія.</p>
+<p class="upd"><b>Що змінилося 1 грудня 2026 р. (версія 0.3.24):</b> у розділі 3b — питання моряка може стати «Питанням дня»; у розділі 3d — колегам надходить зменшена копія фото з Картки, а видалення колеги тепер припиняє звʼязок в обох.</p>
 <p class="upd"><b>Що змінилося 30 листопада 2026 р. (версія 0.3.19):</b> у розділі 3d — файли та реакції в листуванні з колегами.</p>
 <p class="upd"><b>Що змінилося 28 листопада 2026 р. (версія 0.3.15):</b> у розділі 3d — фото в листуванні, імʼя, посада й судно колег оновлюються самі, запрошення посиланням або кодом.</p>
 <p class="upd"><b>Що змінилося 27 листопада 2026 р. (версія 0.3.10):</b> новий розділ 3d «Колеги та листування».</p>
@@ -435,6 +440,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <h2 id="questions-uk">3b. Питання моряків (версія 0.3.0 і новіші)</h2>
 <ul>
 <li>Питання, яке ви ставите на екрані «Запитати», публікується в стрічці моряків разом із відповіддю ШІ і його бачать усі користувачі Sea Wolf. Застосунок попереджає про це до надсилання. Ваші відповіді на питання інших моряків так само бачать усі.</li>
+<li>Питання моряка, на яке ще ніхто не відповів, може бути обране «Питанням дня» і закріплене вгорі стрічки для всіх користувачів — як і раніше лише з посадою та типом судна, без імені.</li>
 <li>Ваше ім’я ніколи не показується — лише посада й тип судна. На наш сервер передається ваш стаж у повних роках (рахується на телефоні за записами стажу; самі записи не передаються). За ним визначається, які відповіді потрапляють у спільні знання ШІ і кому надходять нагадування; він може показуватися поруч із вашими відповідями.</li>
 <li>Перед публікацією текст перевіряється автоматично: номери телефонів, адреси пошти, імена й номери документів приховуються. З доданих фото наш сервер видаляє місцезнаходження та інші метадані.</li>
 <li>Питання й відповіді автоматично перекладаються мовою читача ШІ-сервісом Anthropic, як описано в розділі 3a.</li>
@@ -461,10 +467,10 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <li>Для сповіщення про нове повідомлення ваш телефон сам його розшифровує; текст нікуди не надсилається.</li>
 <li>Фото в листуванні шифруються так само, як повідомлення: наш сервер лише передає їх зашифрованими й видаляє кожне одразу після доставки. Сервер рахує тільки, скільки фото ви надіслали за добу (не більше 30).</li>
 <li>Файли в листуванні (документи з Sea Wolf або файли з телефона, до 10 МБ) шифруються на вашому телефоні окремим ключем, який надходить колезі лише всередині зашифрованого повідомлення. Наш сервер зберігає файл зашифрованим 30 днів, не може його прочитати й віддає тільки вашому колезі, коли той сам натисне «завантажити». Сервер рахує тільки, скільки файлів ви надіслали за добу (не більше 30). «Видалити мої дані на сервері» видаляє й ваші файли. Реакції на повідомлення передаються так само зашифровано.</li>
-<li>Імʼя, посада й судно з вашої Картки самі надходять вашим колегам зашифрованим повідомленням, щоб у них були ваші свіжі дані.</li>
+<li>Імʼя, посада й судно з вашої Картки самі надходять вашим колегам зашифрованим повідомленням, щоб у них були ваші свіжі дані. Так само їм надходить зменшена копія фото з вашої Картки.</li>
 <li>Якщо ви запрошуєте колегу посиланням або кодом, ваша візитка зберігається на нашому сервері разом із кодом. Коли колега прийняв запрошення, на сервері залишається тільки ваше імʼя, решта стирається; якщо ніхто не прийняв — візитка стирається через 30 днів. Хто знає код, побачить візитку, тому надсилайте його лише тому, кого запрошуєте. «Видалити мої дані на сервері» видаляє й ваші запрошення.</li>
 <li>Позначку «Ваш колега» на питаннях і відповідях у стрічці бачите лише ви.</li>
-<li>«Видалити мої дані на сервері» видаляє також ваші запити до колег і візитки чи повідомлення, що ще чекають на сервері. Видалення колеги видаляє листування з ним на вашому телефоні.</li>
+<li>«Видалити мої дані на сервері» видаляє також ваші запити до колег і візитки чи повідомлення, що ще чекають на сервері. Видалення колеги видаляє листування з ним на вашому телефоні. З версії 0.3.24 видалення колеги припиняє звʼязок і на нашому сервері — в обох: візитки, ключі, повідомлення й файли, що ще чекають там, видаляються, колега більше не може вам писати і бачить «Ви більше не колеги». Ваша візитка та попереднє листування залишаються на його телефоні. 30 днів сервер зберігає позначку про те, хто кого видалив, щоб видалений не міг надіслати вам новий запит.</li>
 </ul>
 <h2>4. Резервні копії та передача</h2>
 <p>Резервні копії — це файли, які ви створюєте й зберігаєте самі; вони зашифровані (AES-256) паролем, який обираєте ви. Коли ви надсилаєте картку, CV, файл контакту, файл передачі справ або копію, файл потрапляє лише туди, куди ви його надіслали. Розробник цих файлів не отримує.</p>
@@ -483,6 +489,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <h1>隐私政策</h1>
 <p class="date">生效日期：2026 年 11 月 25 日 · 适用于 Android 版 Sea Wolf 应用（app.seawolf.logbook）</p>
 <p class="note">本译文仅供参考。如有出入，以英文版本为准。</p>
+<p class="upd"><b>2026年12月1日更新（版本 0.3.24）：</b>第 3b 节——海员的问题可能成为“每日问题”；第 3d 节——您名片照片的缩小副本会发送给同事，删除同事现在会结束双方的联系。</p>
 <p class="upd"><b>2026年11月30日更新（版本 0.3.19）：</b>第 3d 节——与同事聊天中的文件和回应。</p>
 <p class="upd"><b>2026年11月28日更新（版本 0.3.15）：</b>第 3d 节——聊天中的照片、同事的姓名、职务和船舶自动更新、通过链接或邀请码邀请。</p>
 <p class="upd"><b>2026年11月27日更新（版本 0.3.10）：</b> 新增第 3d 节“同事与消息”。</p>
@@ -546,6 +553,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <h2 id="questions-zh">3b. 海员问答（0.3.0 及更高版本）</h2>
 <ul>
 <li>您在“提问”页面提出的问题会连同 AI 回答一起发布到海员动态中，所有 Sea Wolf 用户都能看到。发送前应用会提示这一点。您对其他海员问题的回答同样公开。</li>
+<li>尚无人回答的海员问题可能被选为“每日问题”，并置顶显示给所有用户——仍然只显示职务和船型，不显示姓名。</li>
 <li>永远不会显示您的姓名——只显示职务和船型。您的整年海龄（在手机上根据海龄记录计算；记录本身不会发送）会发送到我们的服务器，用于决定哪些回答进入 AI 的共享知识、谁会收到提醒，也可能显示在您的回答旁边。</li>
 <li>发布前文本会自动检查：电话号码、电子邮箱、姓名和证件号码会被隐藏。我们的服务器会删除所附照片中的位置及其他元数据。</li>
 <li>问题和回答会由人工智能服务 Anthropic 自动翻译成读者的语言，详见第 3a 节。</li>
@@ -572,10 +580,10 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <li>新消息通知由您的手机自行解密显示；消息内容不会发送给任何人。</li>
 <li>聊天中的照片与消息一样经过加密：我们的服务器只转发加密后的照片，送达后立即删除。服务器只统计您每天发送的照片数量（不超过 30 张）。</li>
 <li>聊天中的文件（来自 Sea Wolf 的证件或手机中的文件，最大 10 MB）会在您的手机上用单独的密钥加密，该密钥只放在加密消息中发给您的同事。我们的服务器将加密文件保存 30 天，无法读取，只有在您的同事自己点击“下载”时才交给他。服务器只统计您每天发送的文件数量（不超过 30 个）。“删除我在服务器上的数据”也会删除您的文件。对消息的回应同样以加密方式发送。</li>
-<li>您名片中的姓名、职务和船舶会以加密消息的形式自动发送给您的同事，使他们拥有您的最新信息。</li>
+<li>您名片中的姓名、职务和船舶会以加密消息的形式自动发送给您的同事，使他们拥有您的最新信息。您名片照片的缩小副本也以同样方式发送给他们。</li>
 <li>通过链接或邀请码邀请同事时，您的名片会与邀请码一起保存在我们的服务器上。同事接受邀请后，服务器上只保留您的姓名，其余内容全部清除；如果无人接受，名片会在 30 天后清除。知道邀请码的人都能看到名片，因此请只发送给您邀请的人。“删除我在服务器上的数据”也会删除您的邀请。</li>
 <li>动态中问题和回答上的“您的同事”标记只有您自己能看到。</li>
-<li>“删除我在服务器上的数据”也会删除您的同事请求以及仍在服务器上等待的名片或消息。删除同事会删除您手机上与其的聊天记录。</li>
+<li>“删除我在服务器上的数据”也会删除您的同事请求以及仍在服务器上等待的名片或消息。删除同事会删除您手机上与其的聊天记录。自版本 0.3.24 起，删除同事也会在我们的服务器上结束你们双方的联系：仍在服务器上等待的名片、密钥、消息和文件会被删除，该同事无法再给您发消息，并会看到“你们已不再是同事”。您的名片和之前的聊天记录仍保留在他的手机上。服务器会在 30 天内保留谁删除了谁的记录，以免被删除的人再次向您发送请求。</li>
 </ul>
 <h2>4. 备份、分享和交接</h2>
 <p>备份是由您自己创建和保管的文件，并使用您选择的密码加密（AES-256）。当您分享名片、简历、联系人文件、交接文件或备份时，文件只会发送到您指定的地方。开发者从不接收这些文件。</p>
@@ -594,6 +602,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <h1>Kebijakan Privasi</h1>
 <p class="date">Berlaku sejak 25 November 2026 · Untuk aplikasi Sea Wolf untuk Android (app.seawolf.logbook)</p>
 <p class="note">Terjemahan untuk kemudahan. Jika ada perbedaan, versi bahasa Inggris yang berlaku.</p>
+<p class="upd"><b>Yang berubah pada 1 Desember 2026 (versi 0.3.24):</b> bagian 3b — pertanyaan pelaut bisa menjadi «Pertanyaan hari ini»; bagian 3d — salinan kecil foto dari Kartu Anda dikirim ke rekan, dan menghapus rekan kini memutus hubungan bagi kedua pihak.</p>
 <p class="upd"><b>Yang berubah pada 30 November 2026 (versi 0.3.19):</b> bagian 3d — file dan reaksi dalam pesan dengan rekan.</p>
 <p class="upd"><b>Yang berubah pada 28 November 2026 (versi 0.3.15):</b> bagian 3d — foto dalam pesan, nama, jabatan, dan kapal rekan diperbarui otomatis, undangan lewat tautan atau kode.</p>
 <p class="upd"><b>Yang berubah pada 27 November 2026 (versi 0.3.10):</b> bagian baru 3d “Rekan dan pesan”.</p>
@@ -657,6 +666,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <h2 id="questions-id">3b. Pertanyaan pelaut (versi 0.3.0 dan yang lebih baru)</h2>
 <ul>
 <li>Pertanyaan yang Anda ajukan di layar “Tanya” dipublikasikan di umpan pelaut bersama jawaban AI dan terlihat oleh semua pengguna Sea Wolf. Aplikasi memberi tahu hal ini sebelum Anda mengirim. Jawaban Anda untuk pertanyaan pelaut lain juga publik dengan cara yang sama.</li>
+<li>Pertanyaan pelaut yang belum dijawab siapa pun bisa dipilih sebagai «Pertanyaan hari ini» dan disematkan di atas umpan untuk semua pengguna — tetap hanya dengan jabatan dan jenis kapal, tanpa nama.</li>
 <li>Nama Anda tidak pernah ditampilkan — hanya jabatan dan jenis kapal. Masa layar Anda dalam tahun penuh (dihitung di ponsel dari catatan masa layar; catatannya sendiri tidak dikirim) dikirim ke server kami. Angka ini menentukan jawaban mana yang masuk ke pengetahuan bersama AI dan siapa yang menerima pengingat, dan dapat ditampilkan di samping jawaban Anda.</li>
 <li>Sebelum dipublikasikan, teks diperiksa otomatis; nomor telepon, alamat e-mail, nama, dan nomor dokumen disembunyikan. Server kami menghapus lokasi dan metadata lain dari foto yang dilampirkan.</li>
 <li>Pertanyaan dan jawaban diterjemahkan otomatis ke bahasa pembaca oleh layanan AI Anthropic, seperti dijelaskan di bagian 3a.</li>
@@ -683,10 +693,10 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <li>Untuk notifikasi pesan baru, ponsel Anda sendiri membuka pesannya; teksnya tidak dikirim ke siapa pun.</li>
 <li>Foto dalam pesan dienkripsi sama seperti pesan: server kami hanya meneruskannya dalam bentuk terenkripsi dan menghapus masing-masing segera setelah terkirim. Server hanya menghitung berapa foto yang Anda kirim dalam sehari (tidak lebih dari 30).</li>
 <li>File dalam pesan (dokumen dari Sea Wolf atau file dari ponsel Anda, hingga 10 MB) dienkripsi di ponsel Anda dengan kunci terpisah yang dikirim ke rekan Anda hanya di dalam pesan terenkripsi. Server kami menyimpan file terenkripsi selama 30 hari, tidak dapat membacanya, dan hanya memberikannya kepada rekan Anda saat ia sendiri mengetuk “unduh”. Server hanya menghitung berapa file yang Anda kirim dalam sehari (tidak lebih dari 30). “Hapus data saya di server” juga menghapus file Anda. Reaksi pada pesan dikirim terenkripsi dengan cara yang sama.</li>
-<li>Nama, jabatan, dan kapal dari Kartu Anda dikirim otomatis ke rekan Anda dalam pesan terenkripsi, agar mereka memiliki data terbaru Anda.</li>
+<li>Nama, jabatan, dan kapal dari Kartu Anda dikirim otomatis ke rekan Anda dalam pesan terenkripsi, agar mereka memiliki data terbaru Anda. Salinan kecil foto dari Kartu Anda dikirim kepada mereka dengan cara yang sama.</li>
 <li>Saat Anda mengundang rekan lewat tautan atau kode, kartu nama Anda disimpan di server kami bersama kodenya. Setelah rekan menerima undangan, hanya nama Anda yang tersisa di server dan sisanya dihapus; jika tidak ada yang menerima, kartu dihapus setelah 30 hari. Siapa pun yang mengetahui kode dapat melihat kartu, jadi kirimkan hanya kepada orang yang Anda undang. “Hapus data saya di server” juga menghapus undangan Anda.</li>
 <li>Hanya Anda yang melihat tanda «Rekan Anda» pada pertanyaan dan jawaban di Feed.</li>
-<li>“Hapus data saya di server” juga menghapus permintaan rekan Anda serta kartu atau pesan yang masih menunggu di server. Menghapus rekan menghapus percakapan dengannya di ponsel Anda.</li>
+<li>“Hapus data saya di server” juga menghapus permintaan rekan Anda serta kartu atau pesan yang masih menunggu di server. Menghapus rekan menghapus percakapan dengannya di ponsel Anda. Sejak versi 0.3.24, menghapus rekan juga memutus hubungan di server kami bagi kedua pihak: kartu nama, kunci, pesan, dan file yang masih menunggu di sana dihapus, rekan itu tidak bisa lagi mengirim pesan kepada Anda dan melihat «Kalian bukan rekan lagi». Kartu nama Anda dan percakapan sebelumnya tetap ada di ponselnya. Selama 30 hari server menyimpan catatan siapa yang menghapus siapa, agar orang yang dihapus tidak bisa mengirim permintaan baru kepada Anda.</li>
 </ul>
 <h2>4. Cadangan, berbagi, dan serah terima</h2>
 <p>Cadangan adalah file yang Anda buat dan simpan sendiri; file tersebut dienkripsi (AES-256) dengan kata sandi pilihan Anda. Saat Anda membagikan kartu, CV, file kontak, file serah terima, atau cadangan, file hanya dikirim ke tempat yang Anda tuju. Pengembang tidak pernah menerima file ini.</p>
@@ -705,6 +715,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <h1>Patakaran sa Privacy</h1>
 <p class="date">Epektibo mula 25 Nobyembre 2026 · Para sa Sea Wolf app para sa Android (app.seawolf.logbook)</p>
 <p class="note">Salin para sa kaginhawahan. Kung may pagkakaiba, ang bersyong English ang masusunod.</p>
+<p class="upd"><b>Ano ang nagbago noong 1 Disyembre 2026 (bersyon 0.3.24):</b> seksyon 3b — puwedeng maging «Tanong ng araw» ang tanong ng marino; seksyon 3d — ipinapadala sa iyong mga kasamahan ang maliit na kopya ng larawan mula sa iyong Card, at ang pagtanggal ng kasamahan ay tumatapos na sa ugnayan para sa inyong dalawa.</p>
 <p class="upd"><b>Ano ang nagbago noong 30 Nobyembre 2026 (bersyon 0.3.19):</b> seksyon 3d — mga file at reaksyon sa mensahe sa mga kasamahan.</p>
 <p class="upd"><b>Ano ang nagbago noong 28 Nobyembre 2026 (bersyon 0.3.15):</b> seksyon 3d — mga litrato sa mensahe, kusang naa-update ang pangalan, ranggo at barko ng kasamahan, imbitasyon gamit ang link o code.</p>
 <p class="upd"><b>Ano ang nagbago noong 27 Nobyembre 2026 (bersyon 0.3.10):</b> bagong seksyon 3d “Mga kasamahan at mensahe”.</p>
@@ -768,6 +779,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <h2 id="questions-fil">3b. Mga tanong ng seaman (bersyon 0.3.0 at mas bago)</h2>
 <ul>
 <li>Ang tanong na itinatanong mo sa screen na “Magtanong” ay inilalathala sa feed ng mga seaman kasama ang sagot ng AI at nakikita ng lahat ng gumagamit ng Sea Wolf. Sinasabi ito ng app bago ka magpadala. Ang mga sagot mo sa tanong ng ibang seaman ay pampubliko rin.</li>
+<li>Ang tanong ng marino na wala pang sumasagot ay maaaring piliin bilang «Tanong ng araw» at i-pin sa itaas ng feed para sa lahat ng user — ranggo at uri ng barko pa rin lang ang makikita, hindi ang pangalan.</li>
 <li>Hindi kailanman ipinapakita ang pangalan mo — rank at uri ng barko lang. Ipinapadala sa aming server ang buong taon ng iyong sea service (binibilang sa phone mula sa iyong sea service records; hindi ipinapadala ang mismong records). Ginagamit ito para pagpasyahan kung aling mga sagot ang papasok sa shared knowledge ng AI at kung sino ang tatanggap ng paalala, at maaari itong ipakita sa tabi ng iyong mga sagot.</li>
 <li>Bago ilathala, awtomatikong sinusuri ang teksto; itinatago ang mga numero ng telepono, e-mail, pangalan at numero ng dokumento. Tinatanggal ng aming server ang lokasyon at iba pang metadata sa mga nakalakip na litrato.</li>
 <li>Awtomatikong isinasalin ang mga tanong at sagot sa wika ng mambabasa ng AI service na Anthropic, gaya ng nakasaad sa seksyon 3a.</li>
@@ -794,10 +806,10 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <li>Para sa abiso ng bagong mensahe, ang telepono mo mismo ang nagbubukas nito; hindi ipinapadala kanino man ang teksto.</li>
 <li>Naka-encrypt ang mga litrato sa mensahe gaya ng mga mensahe: ipinapasa lang ito ng aming server nang naka-encrypt at binubura agad kapag naihatid na. Binibilang lang ng server kung ilang litrato ang ipinadala mo sa isang araw (hindi hihigit sa 30).</li>
 <li>Ang mga file sa mensahe (mga dokumento mula sa Sea Wolf o file mula sa iyong telepono, hanggang 10 MB) ay naka-encrypt sa iyong telepono gamit ang hiwalay na susi na ipinapadala sa iyong kasamahan sa loob lang ng naka-encrypt na mensahe. Itinatago ng aming server ang naka-encrypt na file nang 30 araw, hindi ito nababasa, at ibinibigay lang sa iyong kasamahan kapag siya mismo ang nag-tap ng “i-download”. Binibilang lang ng server kung ilang file ang ipinadala mo sa isang araw (hindi hihigit sa 30). Binubura rin ng “Burahin ang data ko sa server” ang iyong mga file. Ang mga reaksyon sa mensahe ay ipinapadala rin nang naka-encrypt.</li>
-<li>Kusang ipinapadala sa iyong mga kasamahan ang pangalan, ranggo at barko mula sa iyong Card sa isang naka-encrypt na mensahe, para nasa kanila ang pinakabago mong detalye.</li>
+<li>Kusang ipinapadala sa iyong mga kasamahan ang pangalan, ranggo at barko mula sa iyong Card sa isang naka-encrypt na mensahe, para nasa kanila ang pinakabago mong detalye. Sa parehong paraan, ipinapadala rin sa kanila ang maliit na kopya ng larawan mula sa iyong Card.</li>
 <li>Kapag nag-imbita ka ng kasamahan gamit ang link o code, nakaimbak sa aming server ang visiting card mo kasama ang code. Kapag tinanggap na ng kasamahan, pangalan mo lang ang natitira sa server at binubura ang iba; kung walang tumanggap, binubura ang card pagkalipas ng 30 araw. Makikita ng sinumang nakakaalam ng code ang card, kaya ipadala ito sa taong iniimbitahan mo lang. Binubura rin ng “Burahin ang data ko sa server” ang iyong mga imbitasyon.</li>
 <li>Ikaw lang ang nakakakita ng markang «Kasamahan mo» sa mga tanong at sagot sa Feed.</li>
-<li>Binubura rin ng “Burahin ang data ko sa server” ang iyong mga kahilingan sa kasamahan at ang mga card o mensaheng naghihintay pa sa server. Ang pagtanggal ng kasamahan ay nagbubura ng usapan ninyo sa iyong telepono.</li>
+<li>Binubura rin ng “Burahin ang data ko sa server” ang iyong mga kahilingan sa kasamahan at ang mga card o mensaheng naghihintay pa sa server. Ang pagtanggal ng kasamahan ay nagbubura ng usapan ninyo sa iyong telepono. Mula bersyon 0.3.24, tinatapos din ng pagtanggal ng kasamahan ang ugnayan sa aming server para sa inyong dalawa: binubura ang mga card, susi, mensahe at file na naghihintay pa roon, hindi ka na niya mapapadalhan ng mensahe at makikita niya ang «Hindi na kayo magkasamahan». Nananatili sa kanyang telepono ang iyong card at ang dati ninyong usapan. Sa loob ng 30 araw, nag-iingat ang server ng tala kung sino ang nagtanggal kanino, para hindi ka na mapadalhan ng bagong kahilingan ng tinanggal.</li>
 </ul>
 <h2>4. Backup, pagbabahagi at handover</h2>
 <p>Ang mga backup ay mga file na ikaw mismo ang gumagawa at nagtatago; naka-encrypt ang mga ito (AES-256) gamit ang password na pinili mo. Kapag ibinahagi mo ang card, CV, contact file, handover file o backup, doon lamang pupunta ang file kung saan mo ito ipinadala. Hindi kailanman natatanggap ng developer ang mga file na ito.</p>
@@ -816,6 +828,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <h1>गोपनीयता नीति</h1>
 <p class="date">लागू तिथि: 25 नवंबर 2026 · Android के लिए Sea Wolf ऐप (app.seawolf.logbook) पर लागू</p>
 <p class="note">यह अनुवाद सुविधा के लिए है। किसी भी अंतर की स्थिति में अंग्रेज़ी संस्करण मान्य होगा।</p>
+<p class="upd"><b>1 दिसंबर 2026 को क्या बदला (संस्करण 0.3.24):</b> खंड 3b — किसी नाविक का सवाल «आज का सवाल» बन सकता है; खंड 3d — आपके कार्ड की फ़ोटो की छोटी प्रति सहकर्मियों को जाती है, और किसी सहकर्मी को हटाने पर अब संबंध दोनों तरफ़ से खत्म हो जाता है।</p>
 <p class="upd"><b>30 नवंबर 2026 को क्या बदला (संस्करण 0.3.19):</b> खंड 3d — सहकर्मियों के साथ संदेशों में फ़ाइलें और प्रतिक्रियाएँ।</p>
 <p class="upd"><b>28 नवंबर 2026 को क्या बदला (संस्करण 0.3.15):</b> खंड 3d — संदेशों में फ़ोटो, सहकर्मी का नाम, पद और जहाज़ अपने-आप अपडेट, लिंक या कोड से निमंत्रण।</p>
 <p class="upd"><b>27 नवंबर 2026 को क्या बदला (संस्करण 0.3.10):</b> नया खंड 3d “सहकर्मी और संदेश”।</p>
@@ -879,6 +892,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <h2 id="questions-hi">3b. नाविकों के सवाल (संस्करण 0.3.0 और नए)</h2>
 <ul>
 <li>“पूछें” स्क्रीन पर आप जो सवाल पूछते हैं, वह AI के जवाब के साथ नाविकों की फ़ीड में प्रकाशित होता है और Sea Wolf के सभी उपयोगकर्ता उसे देख सकते हैं। भेजने से पहले ऐप यह बताता है। दूसरे नाविकों के सवालों पर आपके जवाब भी इसी तरह सार्वजनिक होते हैं।</li>
+<li>किसी नाविक का ऐसा सवाल जिसका अभी तक किसी ने जवाब नहीं दिया, «आज का सवाल» चुना जा सकता है और सभी उपयोगकर्ताओं के लिए फ़ीड में सबसे ऊपर पिन किया जा सकता है — तब भी केवल पद और जहाज़ का प्रकार दिखता है, नाम कभी नहीं।</li>
 <li>आपका नाम कभी नहीं दिखाया जाता — केवल पद और जहाज़ का प्रकार। आपका समुद्री अनुभव पूरे वर्षों में (फ़ोन पर आपके सी-सर्विस रिकॉर्ड से गिना जाता है; रिकॉर्ड ख़ुद नहीं भेजे जाते) हमारे सर्वर पर जाता है। इससे तय होता है कि कौन-से जवाब AI के साझा ज्ञान में जुड़ेंगे और किसे रिमाइंडर मिलेंगे, और यह आपके जवाबों के पास दिखाया जा सकता है।</li>
 <li>प्रकाशन से पहले टेक्स्ट अपने-आप जाँचा जाता है; फ़ोन नंबर, ई-मेल पते, नाम और दस्तावेज़ नंबर छिपा दिए जाते हैं। संलग्न फ़ोटो से हमारा सर्वर लोकेशन और अन्य मेटाडेटा हटा देता है।</li>
 <li>सवाल और जवाब AI सेवा Anthropic द्वारा पाठक की भाषा में अपने-आप अनुवादित होते हैं, जैसा भाग 3a में बताया गया है।</li>
@@ -905,10 +919,10 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <li>नए संदेश की सूचना के लिए आपका फ़ोन ख़ुद संदेश खोलता है; उसका पाठ किसी को नहीं भेजा जाता।</li>
 <li>संदेशों में फ़ोटो भी संदेशों की तरह एन्क्रिप्ट होती हैं: हमारा सर्वर उन्हें सिर्फ़ एन्क्रिप्टेड रूप में आगे भेजता है और पहुँचते ही हर फ़ोटो हटा देता है। सर्वर केवल यह गिनता है कि आपने एक दिन में कितनी फ़ोटो भेजीं (30 से अधिक नहीं)।</li>
 <li>संदेशों में फ़ाइलें (Sea Wolf से दस्तावेज़ या आपके फ़ोन की फ़ाइलें, 10 MB तक) आपके फ़ोन पर एक अलग कुंजी से एन्क्रिप्ट होती हैं, जो सहकर्मी को सिर्फ़ एन्क्रिप्टेड संदेश के अंदर जाती है। हमारा सर्वर एन्क्रिप्टेड फ़ाइल 30 दिन रखता है, उसे पढ़ नहीं सकता और सिर्फ़ आपके सहकर्मी को देता है, जब वह ख़ुद “डाउनलोड” दबाए। सर्वर सिर्फ़ यह गिनता है कि आपने एक दिन में कितनी फ़ाइलें भेजीं (30 से ज़्यादा नहीं)। “सर्वर पर मेरा डेटा मिटाएँ” आपकी फ़ाइलें भी मिटा देता है। संदेशों पर प्रतिक्रियाएँ भी इसी तरह एन्क्रिप्टेड भेजी जाती हैं।</li>
-<li>आपके कार्ड से नाम, पद और जहाज़ एन्क्रिप्टेड संदेश में अपने-आप आपके सहकर्मियों को जाते हैं, ताकि उनके पास आपकी ताज़ा जानकारी रहे।</li>
+<li>आपके कार्ड से नाम, पद और जहाज़ एन्क्रिप्टेड संदेश में अपने-आप आपके सहकर्मियों को जाते हैं, ताकि उनके पास आपकी ताज़ा जानकारी रहे। इसी तरह आपके कार्ड की फ़ोटो की एक छोटी प्रति भी उन्हें जाती है।</li>
 <li>जब आप किसी सहकर्मी को लिंक या कोड से बुलाते हैं, तो आपका विज़िटिंग कार्ड कोड के साथ हमारे सर्वर पर रखा जाता है। सहकर्मी के स्वीकार करते ही सर्वर पर केवल आपका नाम रहता है और बाकी मिटा दिया जाता है; अगर कोई स्वीकार न करे, तो कार्ड 30 दिन बाद मिटा दिया जाता है। कोड जानने वाला कोई भी कार्ड देख सकता है, इसलिए इसे केवल उसी को भेजें जिसे आप बुला रहे हैं। “सर्वर पर मेरा डेटा हटाएँ” आपके निमंत्रण भी हटाता है।</li>
 <li>फ़ीड में सवालों और जवाबों पर «आपके सहकर्मी» निशान केवल आप देखते हैं।</li>
-<li>“सर्वर पर मेरा डेटा हटाएँ” आपके सहकर्मी अनुरोध और सर्वर पर अभी प्रतीक्षा कर रहे कार्ड या संदेश भी हटाता है। किसी सहकर्मी को हटाने से आपके फ़ोन पर उसके साथ की बातचीत हट जाती है।</li>
+<li>“सर्वर पर मेरा डेटा हटाएँ” आपके सहकर्मी अनुरोध और सर्वर पर अभी प्रतीक्षा कर रहे कार्ड या संदेश भी हटाता है। किसी सहकर्मी को हटाने से आपके फ़ोन पर उसके साथ की बातचीत हट जाती है। संस्करण 0.3.24 से किसी सहकर्मी को हटाने पर हमारे सर्वर पर भी आप दोनों का संबंध खत्म हो जाता है: वहाँ प्रतीक्षा कर रहे विज़िटिंग कार्ड, कुंजियाँ, संदेश और फ़ाइलें हटा दी जाती हैं, वह सहकर्मी अब आपको संदेश नहीं भेज सकता और उसे «अब आप सहकर्मी नहीं हैं» दिखता है। आपका विज़िटिंग कार्ड और पिछली बातचीत उसके फ़ोन पर बनी रहती है। 30 दिनों तक सर्वर यह नोट रखता है कि किसने किसे हटाया, ताकि हटाया गया व्यक्ति आपको नया अनुरोध न भेज सके।</li>
 </ul>
 <h2>4. बैकअप, शेयरिंग और हैंडओवर</h2>
 <p>बैकअप वे फ़ाइलें हैं जिन्हें आप ख़ुद बनाते और रखते हैं; वे आपके चुने हुए पासवर्ड से एन्क्रिप्ट (AES-256) होती हैं। जब आप अपना कार्ड, CV, कॉन्टैक्ट फ़ाइल, हैंडओवर फ़ाइल या बैकअप शेयर करते हैं, तो फ़ाइल केवल वहीं जाती है जहाँ आप भेजते हैं। डेवलपर को ये फ़ाइलें कभी नहीं मिलतीं।</p>
