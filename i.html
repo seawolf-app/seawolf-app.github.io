@@ -14,11 +14,14 @@
 <body>
 <p id="go"><a href="https://play.google.com/store/apps/details?id=app.seawolf.logbook">Sea Wolf</a></p>
 <script>
-  // Sea Wolf invitation (28.11.2026): opens the app with the code (seawolf://invite/CODE), or Google Play without it.
+  // Sea Wolf invitation (28.11.2026): opens the app with the code (seawolf://invite/CODE), or Google Play.
+  // 02.12.2026: Google Play gets the code as the install referrer (sw_inv=CODE) - a new install offers the invitation.
   (function () {
     var code = (location.hash || '').replace('#', '').replace(/[^A-Za-z0-9-]/g, '').slice(0, 10);
     var play = 'https://play.google.com/store/apps/details?id=app.seawolf.logbook';
     if (!code) { location.replace(play); return; }
+    play += '&referrer=' + encodeURIComponent('sw_inv=' + code);
+    document.querySelector('#go a').href = play;
     if (/Android/i.test(navigator.userAgent)) {
       location.replace('intent://invite/' + code + '#Intent;scheme=seawolf;package=app.seawolf.logbook;S.browser_fallback_url=' +
         encodeURIComponent(play) + ';end');
