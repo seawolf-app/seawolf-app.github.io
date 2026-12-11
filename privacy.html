@@ -149,7 +149,8 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <main class="doc">
 <article lang="en" data-lang="en">
 <h1>Privacy Policy</h1>
-<p class="date">Effective date: 25 November 2026 · Applies to the Sea Wolf app for Android (app.seawolf.logbook)</p>
+<p class="date">Effective date: 11 December 2026 · Applies to the Sea Wolf app for Android (app.seawolf.logbook)</p>
+<p class="upd"><b>What changed on 11 December 2026 (version 0.3.38):</b> section 2 — the microphone, and location is approximate only; section 3a — voice input uses your phone’s speech recognition service, and your rank and vessel type are kept with the notification token; section 3d — invitation links go through our website and Google Play.</p>
 <p class="upd"><b>What changed on 1 December 2026 (version 0.3.24):</b> section 3b — a seafarer’s question can become the “Question of the day”; section 3d — a small copy of your Card photo goes to your colleagues, and removing a colleague now ends the link for both of you.</p>
 <p class="upd"><b>What changed on 30 November 2026 (version 0.3.19):</b> section 3d — files and reactions in messages with colleagues.</p>
 <p class="upd"><b>What changed on 28 November 2026 (version 0.3.15):</b> section 3d — photos in messages, a colleague’s name, rank and vessel kept up to date, invitations by a link or a code.</p>
@@ -162,7 +163,8 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <h2>2. Permissions and the widget</h2>
 <ul>
 <li><b>Camera</b> — only when you scan a document or a QR code. Images are processed on the phone and saved only if you choose to keep them.</li>
-<li><b>Location</b> — only when you tap to record the vessel's position, and only while the app is open. The position is saved on the phone only. The app never tracks location in the background.</li>
+<li><b>Microphone</b> — only when you tap the microphone button to dictate a question or text. Speech is turned into text by your phone’s speech recognition service (usually Google’s), which may process the audio on its own servers under its own policy. Sea Wolf does not record or keep audio; only the resulting text is used.</li>
+<li><b>Location (approximate)</b> — only when you tap to record the vessel's position, and only while the app is open. The app asks only for approximate location. The position is saved on the phone only. The app never tracks location in the background.</li>
 <li><b>Notifications</b> — to remind you about expiring documents, sign-off dates, birthdays and backups. Reminders are scheduled on the phone.</li>
 <li><b>Biometrics</b> — if you turn on fingerprint lock, Android checks your fingerprint; the app never receives fingerprint data.</li>
 <li><b>Photos and files</b> – the app has no access to your gallery or storage. Only on Android 9 and older does it ask for storage permission, and only to save the files you export (CV, backup) to the Download folder. You pick single photos or files in Android's own picker, and the app receives only those. Files that another app sends to Sea Wolf (“Open with”) are taken in only after you confirm. Photos you share to Sea Wolf from another app (“Share”) open in the document scanner, and nothing is saved until you confirm.</li>
@@ -181,7 +183,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <p>Sea Wolf AI is optional. Nothing is sent until you open it and send something yourself. Before first use the app shows what is sent and asks you to confirm.</p>
 <p><b>What is sent when you use Sea Wolf AI</b></p>
 <ul>
-<li>your question (text, or voice converted to text on the phone) and the photos you attach (compressed on the phone);</li>
+<li>your question (text, or your voice turned into text by your phone’s speech recognition service, see section 2) and the photos you attach (compressed on the phone);</li>
 <li>your rank and vessel type from your profile, and the app language;</li>
 <li>up to 3 of your “Technical” diary notes that match the question;</li>
 <li>the text of earlier messages in the current Sea Wolf AI chat (not photos);</li>
@@ -203,7 +205,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <li>When the app starts and has internet, it checks in with our server once: only the random installation identifier and the app version are sent — even if you never use Sea Wolf AI. We use this to count active installations; it is deleted after 30 days.</li>
 <li>Usage counters for this installation (number of requests per day, technical data volume) — for daily limits; deleted after 30 days.</li>
 <li>The result of the Play Integrity check for this installation — replaced by each new check.</li>
-<li>The notification token of this installation and your chosen departments — only to send you notifications; deleted with “Delete my data on the server” or when Google reports the token as invalid (for example, after the app is removed).</li>
+<li>The notification token of this installation, your chosen departments, your rank, vessel type and whole years of sea service — only to send you notifications (a new question goes first to the seafarers whose rank and vessel type suit it); deleted with “Delete my data on the server” or when Google reports the token as invalid (for example, after the app is removed).</li>
 <li>Facts you explicitly ask Sea Wolf AI to remember (“remember: …”) — until you delete them in the app or delete your data on the server.</li>
 <li>If you press 👍 or 👎 with a correction, the question, answer and correction are kept to improve answers for all users, without your name.</li>
 <li><b>Seafarers' questions:</b> a question you publish with “Ask seafarers”, answers you post, and attached photos are stored on the server and visible to all Sea Wolf users, without your name (only rank and vessel type). Before publishing, the text is checked automatically; phone numbers, e-mails, names and document numbers are hidden. You can delete your question or answer at any time; answers confirmed by other seafarers may be kept, without your name, in Sea Wolf AI's shared knowledge.</li>
@@ -242,7 +244,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <li>Photos in messages are encrypted just like messages: our server only passes them on encrypted and deletes each one as soon as it is delivered. The server only counts how many photos you sent in a day (no more than 30).</li>
 <li>Files in messages (documents from Sea Wolf or files from your phone, up to 10 MB) are encrypted on your phone with a separate key that goes to your colleague only inside an encrypted message. Our server keeps the encrypted file for 30 days, cannot read it and gives it only to your colleague when they tap “download”. The server only counts how many files you sent in a day (no more than 30). “Delete my data on the server” deletes your files too. Reactions to messages are sent encrypted the same way.</li>
 <li>The name, rank and vessel from your Card are sent to your colleagues automatically in an encrypted message, so that they have your current details. A small copy of the photo from your Card is sent to them the same way.</li>
-<li>When you invite a colleague by a link or a code, your visiting card is stored on our server together with the code. Once the colleague accepts, only your name stays on the server and the rest is wiped; if nobody accepts, the card is wiped after 30 days. Anyone who knows the code can see the card, so send it only to the person you invite. “Delete my data on the server” also deletes your invitations.</li>
+<li>When you invite a colleague by a link or a code, your visiting card is stored on our server together with the code. Once the colleague accepts, only your name stays on the server and the rest is wiped; if nobody accepts, the card is wiped after 30 days. Anyone who knows the code can see the card, so send it only to the person you invite. “Delete my data on the server” also deletes your invitations. An invitation link opens our website seawolfapp.com, which sends the person to Sea Wolf in Google Play together with the invitation code; after installing, the app reads this code from Google Play (Install Referrer) to open the invitation. Nothing else is sent.</li>
 <li>Only you see the “Your colleague” mark on questions and answers in the feed.</li>
 <li>“Delete my data on the server” also deletes your colleague requests and any cards or messages still waiting on the server. Removing a colleague deletes the conversation with him on your phone. Since version 0.3.24, removing a colleague also ends the link on our server for both of you: visiting cards, keys, messages and files still waiting there are deleted, the colleague can no longer write to you and sees “You are no longer colleagues”. Your visiting card and your earlier conversation stay on his phone. For 30 days the server keeps a note of who removed whom, so that the removed person cannot send you a new request.</li>
 </ul>
@@ -261,8 +263,9 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 </article>
 <article lang="ru" data-lang="ru" hidden>
 <h1>Политика конфиденциальности</h1>
-<p class="date">Действует с 25 ноября 2026 г. · Для приложения Sea Wolf для Android (app.seawolf.logbook)</p>
+<p class="date">Действует с 11 декабря 2026 г. · Для приложения Sea Wolf для Android (app.seawolf.logbook)</p>
 <p class="note">Перевод для удобства. При расхождении действует английская версия.</p>
+<p class="upd"><b>Что изменилось 11 декабря 2026 г. (версия 0.3.38):</b> в разделе 2 — микрофон, а местоположение только приблизительное; в разделе 3a — голосовой ввод идёт через службу распознавания речи телефона, а вместе с токеном уведомлений хранятся ваши должность и тип судна; в разделе 3d — ссылки-приглашения идут через наш сайт и Google Play.</p>
 <p class="upd"><b>Что изменилось 1 декабря 2026 г. (версия 0.3.24):</b> в разделе 3b — вопрос моряка может стать «Вопросом дня»; в разделе 3d — коллегам уходит уменьшенная копия фото из Карточки, а удаление коллеги теперь прерывает связь у обоих.</p>
 <p class="upd"><b>Что изменилось 30 ноября 2026 г. (версия 0.3.19):</b> в разделе 3d — файлы и реакции в переписке с коллегами.</p>
 <p class="upd"><b>Что изменилось 28 ноября 2026 г. (версия 0.3.15):</b> в разделе 3d — фото в переписке, имя, должность и судно коллег обновляются сами, приглашения по ссылке или коду.</p>
@@ -275,7 +278,8 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <h2>2. Разрешения и виджет</h2>
 <ul>
 <li><b>Камера</b> — только при сканировании документа или QR-кода. Изображения обрабатываются на телефоне и сохраняются, только если вы решите их оставить.</li>
-<li><b>Местоположение</b> — только когда вы сами записываете позицию судна и только пока приложение открыто. Позиция сохраняется только на телефоне. Слежения в фоне нет.</li>
+<li><b>Микрофон</b> — только когда вы нажимаете кнопку микрофона, чтобы надиктовать вопрос или текст. Речь превращает в текст служба распознавания речи вашего телефона (обычно Google), которая может обрабатывать звук на своих серверах по своим правилам. Sea Wolf не записывает и не хранит звук — используется только полученный текст.</li>
+<li><b>Местоположение (приблизительное)</b> — только когда вы сами записываете позицию судна и только пока приложение открыто. Приложение запрашивает только приблизительное местоположение. Позиция сохраняется только на телефоне. Слежения в фоне нет.</li>
 <li><b>Уведомления</b> — напоминания об истечении документов, списании, днях рождения и резервных копиях. Напоминания ставятся на самом телефоне.</li>
 <li><b>Биометрия</b> — если включена защита отпечатком, его проверяет Android; приложение не получает данные отпечатка.</li>
 <li><b>Фото и файлы</b> – у приложения нет доступа к галерее и памяти телефона. Только на Android 9 и более ранних версиях оно просит разрешение на память — и только чтобы сохранить выгруженные вами файлы (CV, резервную копию) в папку «Загрузки». Вы сами выбираете отдельные фото или файлы в системном окне Android, и приложение получает только их. Файлы, которые другое приложение передаёт в Sea Wolf («Открыть с помощью»), принимаются только после вашего подтверждения. Фото, которые вы отправляете в Sea Wolf из другого приложения («Поделиться»), открываются в сканере документов, и ничего не сохраняется без вашего подтверждения.</li>
@@ -294,7 +298,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <p>ИИ Sea Wolf — необязательная функция. Ничего не отправляется, пока вы сами не откроете его и не отправите вопрос. Перед первым использованием приложение показывает, что именно уходит на сервер, и просит подтвердить.</p>
 <p><b>Что отправляется, когда вы пользуетесь ИИ Sea Wolf</b></p>
 <ul>
-<li>ваш вопрос (текстом или голосом, переведённым в текст на телефоне) и приложенные фото (сжатые на телефоне);</li>
+<li>ваш вопрос (текстом или голосом, который превращает в текст служба распознавания речи телефона, см. раздел 2) и приложенные фото (сжатые на телефоне);</li>
 <li>должность и тип судна из вашей карточки, язык приложения;</li>
 <li>до 3 ваших заметок «Техника» из дневника, подходящих к вопросу;</li>
 <li>текст предыдущих сообщений текущего чата с ИИ Sea Wolf (без фото);</li>
@@ -316,7 +320,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <li>При запуске, если есть интернет, приложение один раз обращается к нашему серверу: передаются только случайный номер установки и версия приложения — даже если вы не пользуетесь ИИ Sea Wolf. Это нужно, чтобы считать число активных установок; удаляется через 30 дней.</li>
 <li>Счётчики использования для этой установки (число запросов в день, объём трафика) — для дневного лимита; удаляются через 30 дней.</li>
 <li>Результат проверки Play Integrity для этой установки — заменяется при каждой новой проверке.</li>
-<li>Токен уведомлений этой установки и выбранные вами службы — только чтобы присылать уведомления; удаляется кнопкой «Удалить мои данные на сервере» или когда Google сообщает, что токен недействителен (например, после удаления приложения).</li>
+<li>Токен уведомлений этой установки, выбранные вами службы, ваши должность, тип судна и полные годы стажа — только чтобы присылать уведомления (новый вопрос сначала приходит морякам, чьи должность и тип судна ему подходят); удаляется кнопкой «Удалить мои данные на сервере» или когда Google сообщает, что токен недействителен (например, после удаления приложения).</li>
 <li>Факты, которые вы сами попросили ИИ Sea Wolf запомнить («запомни: …»), — пока вы их не удалите в приложении или не удалите свои данные на сервере.</li>
 <li>Если вы нажали 👍 или 👎 с исправлением, вопрос, ответ и исправление сохраняются, чтобы улучшать ответы для всех, без вашего имени.</li>
 <li><b>Вопросы моряков:</b> вопрос, который вы опубликовали кнопкой «Спросить моряков», ваши ответы и приложенные фото хранятся на сервере и видны всем пользователям Sea Wolf без вашего имени (видны только должность и тип судна). Перед публикацией текст проверяется автоматически: телефоны, e-mail, имена и номера документов скрываются. Свой вопрос или ответ можно удалить в любой момент; ответы, подтверждённые другими моряками, могут остаться без вашего имени в общих знаниях ИИ Sea Wolf.</li>
@@ -355,7 +359,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <li>Фото в переписке шифруются так же, как сообщения: наш сервер только передаёт их зашифрованными и удаляет каждое сразу после доставки. Сервер считает лишь, сколько фото вы отправили за сутки (не больше 30).</li>
 <li>Файлы в переписке (документы из Sea Wolf или файлы с телефона, до 10 МБ) шифруются на вашем телефоне отдельным ключом, который уходит коллеге только внутри зашифрованного сообщения. Наш сервер хранит файл зашифрованным 30 дней, не может его прочитать и отдаёт только вашему коллеге, когда тот сам нажмёт «скачать». Сервер считает лишь, сколько файлов вы отправили за сутки (не больше 30). «Удалить мои данные на сервере» удаляет и ваши файлы. Реакции на сообщения передаются так же зашифрованно.</li>
 <li>Имя, должность и судно из вашей Карточки сами уходят вашим коллегам зашифрованным сообщением, чтобы у них были ваши свежие данные. Так же им уходит уменьшенная копия фото из вашей Карточки.</li>
-<li>Если вы приглашаете коллегу ссылкой или кодом, ваша визитка хранится на нашем сервере вместе с кодом. Когда коллега принял приглашение, на сервере остаётся только ваше имя, остальное стирается; если никто не принял — визитка стирается через 30 дней. Кто знает код, увидит визитку, поэтому отправляйте его только тому, кого приглашаете. «Удалить мои данные на сервере» удаляет и ваши приглашения.</li>
+<li>Если вы приглашаете коллегу ссылкой или кодом, ваша визитка хранится на нашем сервере вместе с кодом. Когда коллега принял приглашение, на сервере остаётся только ваше имя, остальное стирается; если никто не принял — визитка стирается через 30 дней. Кто знает код, увидит визитку, поэтому отправляйте его только тому, кого приглашаете. «Удалить мои данные на сервере» удаляет и ваши приглашения. Ссылка-приглашение открывает наш сайт seawolfapp.com, который ведёт к Sea Wolf в Google Play вместе с кодом приглашения; после установки приложение берёт этот код у Google Play (Install Referrer), чтобы открыть приглашение. Больше ничего не передаётся.</li>
 <li>Отметку «Ваш коллега» на вопросах и ответах в ленте видите только вы.</li>
 <li>«Удалить мои данные на сервере» удаляет и ваши запросы в коллеги, и визитки или сообщения, ещё ждущие на сервере. Удаление коллеги удаляет переписку с ним на вашем телефоне. С версии 0.3.24 удаление коллеги прерывает связь и на нашем сервере — у вас обоих: визитки, ключи, сообщения и файлы, ещё ждущие там, удаляются, коллега больше не может вам писать и видит «Вы больше не коллеги». Ваша визитка и прежняя переписка остаются на его телефоне. 30 дней сервер хранит отметку о том, кто кого удалил, чтобы удалённый не мог прислать вам новый запрос.</li>
 </ul>
@@ -374,8 +378,9 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 </article>
 <article lang="uk" data-lang="uk" hidden>
 <h1>Політика конфіденційності</h1>
-<p class="date">Діє з 25 листопада 2026 р. · Для застосунку Sea Wolf для Android (app.seawolf.logbook)</p>
+<p class="date">Діє з 11 грудня 2026 р. · Для застосунку Sea Wolf для Android (app.seawolf.logbook)</p>
 <p class="note">Переклад для зручності. У разі розбіжностей діє англійська версія.</p>
+<p class="upd"><b>Що змінилося 11 грудня 2026 р. (версія 0.3.38):</b> у розділі 2 — мікрофон, а місцезнаходження лише приблизне; у розділі 3a — голосове введення йде через службу розпізнавання мовлення телефона, а разом із токеном сповіщень зберігаються ваші посада й тип судна; у розділі 3d — посилання-запрошення йдуть через наш сайт і Google Play.</p>
 <p class="upd"><b>Що змінилося 1 грудня 2026 р. (версія 0.3.24):</b> у розділі 3b — питання моряка може стати «Питанням дня»; у розділі 3d — колегам надходить зменшена копія фото з Картки, а видалення колеги тепер припиняє звʼязок в обох.</p>
 <p class="upd"><b>Що змінилося 30 листопада 2026 р. (версія 0.3.19):</b> у розділі 3d — файли та реакції в листуванні з колегами.</p>
 <p class="upd"><b>Що змінилося 28 листопада 2026 р. (версія 0.3.15):</b> у розділі 3d — фото в листуванні, імʼя, посада й судно колег оновлюються самі, запрошення посиланням або кодом.</p>
@@ -388,7 +393,8 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <h2>2. Дозволи й віджет</h2>
 <ul>
 <li><b>Камера</b> — лише під час сканування документа або QR-коду. Зображення обробляються на телефоні й зберігаються, лише якщо ви вирішите їх залишити.</li>
-<li><b>Місцезнаходження</b> — лише коли ви самі записуєте позицію судна і лише поки застосунок відкритий. Позиція зберігається тільки на телефоні. Стеження у фоні немає.</li>
+<li><b>Мікрофон</b> — лише коли ви натискаєте кнопку мікрофона, щоб надиктувати запитання або текст. Мовлення перетворює на текст служба розпізнавання мовлення вашого телефона (зазвичай Google), яка може обробляти звук на своїх серверах за своїми правилами. Sea Wolf не записує і не зберігає звук — використовується лише отриманий текст.</li>
+<li><b>Місцезнаходження (приблизне)</b> — лише коли ви самі записуєте позицію судна і лише поки застосунок відкритий. Застосунок запитує лише приблизне місцезнаходження. Позиція зберігається тільки на телефоні. Стеження у фоні немає.</li>
 <li><b>Сповіщення</b> — нагадування про закінчення документів, списання, дні народження й резервні копії. Нагадування ставляться на самому телефоні.</li>
 <li><b>Біометрія</b> — якщо ввімкнено захист відбитком, його перевіряє Android; застосунок не отримує дані відбитка.</li>
 <li><b>Фото і файли</b> – застосунок не має доступу до галереї та пам’яті телефону. Лише на Android 9 і старіших він просить дозвіл на пам’ять — і лише щоб зберегти вивантажені вами файли (CV, резервну копію) у папку «Завантаження». Ви самі вибираєте окремі фото або файли в системному вікні Android, і застосунок отримує лише їх. Файли, які інший застосунок передає в Sea Wolf («Відкрити за допомогою»), приймаються лише після вашого підтвердження. Фото, які ви надсилаєте в Sea Wolf з іншого застосунку («Поділитися»), відкриваються в сканері документів, і нічого не зберігається без вашого підтвердження.</li>
@@ -407,7 +413,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <p>ШІ Sea Wolf — необов’язкова функція. Нічого не надсилається, доки ви самі не відкриєте його й не надішлете щось. Перед першим використанням застосунок показує, що саме надсилається, і просить підтвердити.</p>
 <p><b>Що надсилається, коли ви користуєтеся ШІ Sea Wolf</b></p>
 <ul>
-<li>ваше запитання (текстом або голосом, перетвореним на текст на телефоні) і фото, які ви додаєте (стиснені на телефоні);</li>
+<li>ваше запитання (текстом або голосом, який перетворює на текст служба розпізнавання мовлення телефона, див. розділ 2) і фото, які ви додаєте (стиснені на телефоні);</li>
 <li>ваша посада й тип судна з вашого профілю, а також мова застосунку;</li>
 <li>до 3 ваших нотаток «Техніка» зі щоденника, що відповідають запитанню;</li>
 <li>текст попередніх повідомлень поточного чату з ШІ Sea Wolf (без фото);</li>
@@ -429,7 +435,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <li>Під час запуску, якщо є інтернет, застосунок один раз звертається до нашого сервера: передаються лише випадковий номер встановлення та версія застосунку — навіть якщо ви не користуєтеся ШІ Sea Wolf. Це потрібно, щоб рахувати кількість активних встановлень; видаляється через 30 днів.</li>
 <li>Лічильники використання для цієї інсталяції (кількість запитів на день, обсяг технічних даних) — для денних лімітів; видаляються через 30 днів.</li>
 <li>Результат перевірки Play Integrity для цієї інсталяції — замінюється під час кожної нової перевірки.</li>
-<li>Токен сповіщень цієї інсталяції та обрані вами служби — лише щоб надсилати сповіщення; видаляється кнопкою «Видалити мої дані на сервері» або коли Google повідомляє, що токен недійсний (наприклад, після видалення застосунку).</li>
+<li>Токен сповіщень цієї інсталяції, обрані вами служби, ваші посада, тип судна й повні роки стажу — лише щоб надсилати сповіщення (нове питання спершу надходить морякам, чиї посада й тип судна йому підходять); видаляється кнопкою «Видалити мої дані на сервері» або коли Google повідомляє, що токен недійсний (наприклад, після видалення застосунку).</li>
 <li>Факти, які ви прямо попросили ШІ Sea Wolf запам’ятати («запам’ятай: …»), — доки ви не видалите їх у застосунку або не видалите свої дані на сервері.</li>
 <li>Якщо ви натискаєте 👍 або 👎 з виправленням, запитання, відповідь і виправлення зберігаються, щоб покращувати відповіді для всіх користувачів, без вашого імені.</li>
 <li><b>Запитання моряків:</b> запитання, яке ви публікуєте кнопкою «Запитати моряків», відповіді, які ви публікуєте, і додані фото зберігаються на сервері й видні всім користувачам Sea Wolf без вашого імені (лише посада й тип судна). Перед публікацією текст перевіряється автоматично; номери телефонів, e-mail, імена й номери документів приховуються. Ви можете будь-коли видалити своє запитання чи відповідь; відповіді, підтверджені іншими моряками, можуть залишитися без вашого імені в спільних знаннях ШІ Sea Wolf.</li>
@@ -468,7 +474,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <li>Фото в листуванні шифруються так само, як повідомлення: наш сервер лише передає їх зашифрованими й видаляє кожне одразу після доставки. Сервер рахує тільки, скільки фото ви надіслали за добу (не більше 30).</li>
 <li>Файли в листуванні (документи з Sea Wolf або файли з телефона, до 10 МБ) шифруються на вашому телефоні окремим ключем, який надходить колезі лише всередині зашифрованого повідомлення. Наш сервер зберігає файл зашифрованим 30 днів, не може його прочитати й віддає тільки вашому колезі, коли той сам натисне «завантажити». Сервер рахує тільки, скільки файлів ви надіслали за добу (не більше 30). «Видалити мої дані на сервері» видаляє й ваші файли. Реакції на повідомлення передаються так само зашифровано.</li>
 <li>Імʼя, посада й судно з вашої Картки самі надходять вашим колегам зашифрованим повідомленням, щоб у них були ваші свіжі дані. Так само їм надходить зменшена копія фото з вашої Картки.</li>
-<li>Якщо ви запрошуєте колегу посиланням або кодом, ваша візитка зберігається на нашому сервері разом із кодом. Коли колега прийняв запрошення, на сервері залишається тільки ваше імʼя, решта стирається; якщо ніхто не прийняв — візитка стирається через 30 днів. Хто знає код, побачить візитку, тому надсилайте його лише тому, кого запрошуєте. «Видалити мої дані на сервері» видаляє й ваші запрошення.</li>
+<li>Якщо ви запрошуєте колегу посиланням або кодом, ваша візитка зберігається на нашому сервері разом із кодом. Коли колега прийняв запрошення, на сервері залишається тільки ваше імʼя, решта стирається; якщо ніхто не прийняв — візитка стирається через 30 днів. Хто знає код, побачить візитку, тому надсилайте його лише тому, кого запрошуєте. «Видалити мої дані на сервері» видаляє й ваші запрошення. Посилання-запрошення відкриває наш сайт seawolfapp.com, який веде до Sea Wolf у Google Play разом із кодом запрошення; після встановлення застосунок бере цей код у Google Play (Install Referrer), щоб відкрити запрошення. Більше нічого не передається.</li>
 <li>Позначку «Ваш колега» на питаннях і відповідях у стрічці бачите лише ви.</li>
 <li>«Видалити мої дані на сервері» видаляє також ваші запити до колег і візитки чи повідомлення, що ще чекають на сервері. Видалення колеги видаляє листування з ним на вашому телефоні. З версії 0.3.24 видалення колеги припиняє звʼязок і на нашому сервері — в обох: візитки, ключі, повідомлення й файли, що ще чекають там, видаляються, колега більше не може вам писати і бачить «Ви більше не колеги». Ваша візитка та попереднє листування залишаються на його телефоні. 30 днів сервер зберігає позначку про те, хто кого видалив, щоб видалений не міг надіслати вам новий запит.</li>
 </ul>
@@ -487,8 +493,9 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 </article>
 <article lang="zh" data-lang="zh" hidden>
 <h1>隐私政策</h1>
-<p class="date">生效日期：2026 年 11 月 25 日 · 适用于 Android 版 Sea Wolf 应用（app.seawolf.logbook）</p>
+<p class="date">生效日期：2026 年 12 月 11 日 · 适用于 Android 版 Sea Wolf 应用（app.seawolf.logbook）</p>
 <p class="note">本译文仅供参考。如有出入，以英文版本为准。</p>
+<p class="upd"><b>2026年12月11日更新（版本 0.3.38）：</b>第 2 节——麦克风，且位置仅为大致位置；第 3a 节——语音输入使用手机的语音识别服务，通知令牌连同您的职务和船型一起保存；第 3d 节——邀请链接经由我们的网站和 Google Play。</p>
 <p class="upd"><b>2026年12月1日更新（版本 0.3.24）：</b>第 3b 节——海员的问题可能成为“每日问题”；第 3d 节——您名片照片的缩小副本会发送给同事，删除同事现在会结束双方的联系。</p>
 <p class="upd"><b>2026年11月30日更新（版本 0.3.19）：</b>第 3d 节——与同事聊天中的文件和回应。</p>
 <p class="upd"><b>2026年11月28日更新（版本 0.3.15）：</b>第 3d 节——聊天中的照片、同事的姓名、职务和船舶自动更新、通过链接或邀请码邀请。</p>
@@ -501,7 +508,8 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <h2>2. 权限与小组件</h2>
 <ul>
 <li><b>相机</b>——仅在您扫描证书或二维码时使用。图像在手机上处理，只有您选择保留时才会保存。</li>
-<li><b>位置</b>——仅在您点击记录船位时、且仅在应用打开期间使用。船位只保存在手机上。本应用从不在后台跟踪位置。</li>
+<li><b>麦克风</b>——仅在您点击麦克风按钮口述问题或文字时使用。语音由手机的语音识别服务（通常为 Google）转换为文字，该服务可能按其自身政策在其服务器上处理音频。Sea Wolf 不录制也不保存音频，只使用识别出的文字。</li>
+<li><b>位置（大致）</b>——仅在您点击记录船位时、且仅在应用打开期间使用。应用只请求大致位置。船位只保存在手机上。本应用从不在后台跟踪位置。</li>
 <li><b>通知</b>——提醒证书到期、下船日期、生日和备份。提醒在手机本地安排。</li>
 <li><b>生物识别</b>——如果您开启指纹锁，由 Android 验证指纹；本应用从不获取指纹数据。</li>
 <li><b>照片和文件</b>——本应用无权访问您的相册或存储。仅在 Android 9 及更早版本上，才会申请存储权限，且仅用于把您导出的文件（简历、备份）保存到“下载”文件夹。您在 Android 自带的选择器中挑选单张照片或文件，本应用只会收到这些内容。其他应用发送给 Sea Wolf 的文件（“打开方式”）只有在您确认后才会被接收。您从其他应用分享到 Sea Wolf 的照片（“分享”）会在证书扫描器中打开，未经您确认不会保存任何内容。</li>
@@ -520,7 +528,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <p>Sea Wolf 人工智能是可选功能。在您自己打开它并发送内容之前，不会发送任何内容。首次使用前，应用会显示将发送哪些内容，并请您确认。</p>
 <p><b>使用 Sea Wolf 人工智能时发送的内容</b></p>
 <ul>
-<li>您的问题（文字，或在手机上转换为文字的语音）以及您附加的照片（在手机上压缩）；</li>
+<li>您的问题（文字，或由手机语音识别服务转换为文字的语音，见第 2 节）以及您附加的照片（在手机上压缩）；</li>
 <li>您个人资料中的职务和船舶类型，以及应用语言；</li>
 <li>日志中与问题相关的最多 3 条您的“技术”笔记；</li>
 <li>当前 Sea Wolf 人工智能对话中先前消息的文字（不含照片）；</li>
@@ -542,7 +550,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <li>应用启动且有网络时，会与我们的服务器联系一次：只发送随机安装标识和应用版本——即使您从未使用 Sea Wolf 人工智能。我们用它来统计活跃安装数量；30天后删除。</li>
 <li>本次安装的使用计数（每日请求次数、技术数据量）——用于每日限额；30 天后删除。</li>
 <li>本次安装的 Play Integrity 校验结果——每次新的校验都会将其替换。</li>
-<li>本次安装的通知令牌和你选择的部门——仅用于向你发送通知；可通过“删除我在服务器上的数据”删除，或在 Google 报告令牌失效时（例如卸载应用后）自动删除。</li>
+<li>本次安装的通知令牌、你选择的部门、你的职务、船型和完整海龄年数——仅用于向你发送通知（新问题会先发给职务和船型与之相符的海员）；可通过“删除我在服务器上的数据”删除，或在 Google 报告令牌失效时（例如卸载应用后）自动删除。</li>
 <li>您明确要求 Sea Wolf 人工智能记住的事实（“记住：……”）——保留到您在应用中将其删除或删除您在服务器上的数据为止。</li>
 <li>如果您点按 👍 或 👎 并附上更正，问题、回答和更正将被保留，用于为所有用户改进回答，不含您的姓名。</li>
 <li><b>海员提问：</b>您通过“问海员”发布的问题、您发布的回答以及附加的照片会保存在服务器上，所有 Sea Wolf 用户都能看到，但不显示您的姓名（仅显示职务和船舶类型）。发布前会自动检查文字；电话号码、电子邮件、姓名和证书号码会被隐藏。您可以随时删除自己的问题或回答；经其他海员确认的回答可能会以不含您姓名的形式保留在 Sea Wolf 人工智能的共享知识中。</li>
@@ -581,7 +589,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <li>聊天中的照片与消息一样经过加密：我们的服务器只转发加密后的照片，送达后立即删除。服务器只统计您每天发送的照片数量（不超过 30 张）。</li>
 <li>聊天中的文件（来自 Sea Wolf 的证件或手机中的文件，最大 10 MB）会在您的手机上用单独的密钥加密，该密钥只放在加密消息中发给您的同事。我们的服务器将加密文件保存 30 天，无法读取，只有在您的同事自己点击“下载”时才交给他。服务器只统计您每天发送的文件数量（不超过 30 个）。“删除我在服务器上的数据”也会删除您的文件。对消息的回应同样以加密方式发送。</li>
 <li>您名片中的姓名、职务和船舶会以加密消息的形式自动发送给您的同事，使他们拥有您的最新信息。您名片照片的缩小副本也以同样方式发送给他们。</li>
-<li>通过链接或邀请码邀请同事时，您的名片会与邀请码一起保存在我们的服务器上。同事接受邀请后，服务器上只保留您的姓名，其余内容全部清除；如果无人接受，名片会在 30 天后清除。知道邀请码的人都能看到名片，因此请只发送给您邀请的人。“删除我在服务器上的数据”也会删除您的邀请。</li>
+<li>通过链接或邀请码邀请同事时，您的名片会与邀请码一起保存在我们的服务器上。同事接受邀请后，服务器上只保留您的姓名，其余内容全部清除；如果无人接受，名片会在 30 天后清除。知道邀请码的人都能看到名片，因此请只发送给您邀请的人。“删除我在服务器上的数据”也会删除您的邀请。邀请链接会打开我们的网站 seawolfapp.com，网站将对方连同邀请码一起引导到 Google Play 中的 Sea Wolf；安装后，应用从 Google Play 读取该邀请码（Install Referrer）以打开邀请。不会传送其他任何内容。</li>
 <li>动态中问题和回答上的“您的同事”标记只有您自己能看到。</li>
 <li>“删除我在服务器上的数据”也会删除您的同事请求以及仍在服务器上等待的名片或消息。删除同事会删除您手机上与其的聊天记录。自版本 0.3.24 起，删除同事也会在我们的服务器上结束你们双方的联系：仍在服务器上等待的名片、密钥、消息和文件会被删除，该同事无法再给您发消息，并会看到“你们已不再是同事”。您的名片和之前的聊天记录仍保留在他的手机上。服务器会在 30 天内保留谁删除了谁的记录，以免被删除的人再次向您发送请求。</li>
 </ul>
@@ -600,8 +608,9 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 </article>
 <article lang="id" data-lang="id" hidden>
 <h1>Kebijakan Privasi</h1>
-<p class="date">Berlaku sejak 25 November 2026 · Untuk aplikasi Sea Wolf untuk Android (app.seawolf.logbook)</p>
+<p class="date">Berlaku sejak 11 Desember 2026 · Untuk aplikasi Sea Wolf untuk Android (app.seawolf.logbook)</p>
 <p class="note">Terjemahan untuk kemudahan. Jika ada perbedaan, versi bahasa Inggris yang berlaku.</p>
+<p class="upd"><b>Yang berubah pada 11 Desember 2026 (versi 0.3.38):</b> bagian 2 — mikrofon, dan lokasi hanya perkiraan; bagian 3a — input suara memakai layanan pengenalan ucapan ponsel Anda, dan jabatan serta tipe kapal Anda disimpan bersama token notifikasi; bagian 3d — tautan undangan melewati situs kami dan Google Play.</p>
 <p class="upd"><b>Yang berubah pada 1 Desember 2026 (versi 0.3.24):</b> bagian 3b — pertanyaan pelaut bisa menjadi «Pertanyaan hari ini»; bagian 3d — salinan kecil foto dari Kartu Anda dikirim ke rekan, dan menghapus rekan kini memutus hubungan bagi kedua pihak.</p>
 <p class="upd"><b>Yang berubah pada 30 November 2026 (versi 0.3.19):</b> bagian 3d — file dan reaksi dalam pesan dengan rekan.</p>
 <p class="upd"><b>Yang berubah pada 28 November 2026 (versi 0.3.15):</b> bagian 3d — foto dalam pesan, nama, jabatan, dan kapal rekan diperbarui otomatis, undangan lewat tautan atau kode.</p>
@@ -614,7 +623,8 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <h2>2. Izin dan widget</h2>
 <ul>
 <li><b>Kamera</b> — hanya saat Anda memindai dokumen atau kode QR. Gambar diproses di ponsel dan hanya disimpan jika Anda memilih untuk menyimpannya.</li>
-<li><b>Lokasi</b> — hanya saat Anda mengetuk untuk mencatat posisi kapal, dan hanya saat aplikasi terbuka. Posisi hanya disimpan di ponsel. Aplikasi tidak pernah melacak lokasi di latar belakang.</li>
+<li><b>Mikrofon</b> — hanya saat Anda mengetuk tombol mikrofon untuk mendiktekan pertanyaan atau teks. Ucapan diubah menjadi teks oleh layanan pengenalan ucapan ponsel Anda (biasanya milik Google), yang dapat memproses audio di servernya sendiri sesuai kebijakannya. Sea Wolf tidak merekam atau menyimpan audio; hanya teks hasilnya yang dipakai.</li>
+<li><b>Lokasi (perkiraan)</b> — hanya saat Anda mengetuk untuk mencatat posisi kapal, dan hanya saat aplikasi terbuka. Aplikasi hanya meminta lokasi perkiraan. Posisi hanya disimpan di ponsel. Aplikasi tidak pernah melacak lokasi di latar belakang.</li>
 <li><b>Notifikasi</b> — untuk mengingatkan dokumen yang akan habis berlaku, tanggal sign-off, ulang tahun, dan cadangan. Pengingat dijadwalkan di ponsel.</li>
 <li><b>Biometrik</b> — jika Anda mengaktifkan kunci sidik jari, Android yang memeriksa sidik jari Anda; aplikasi tidak pernah menerima data sidik jari.</li>
 <li><b>Foto dan file</b> – aplikasi tidak memiliki akses ke galeri atau penyimpanan Anda. Hanya di Android 9 dan versi lebih lama aplikasi meminta izin penyimpanan, dan hanya untuk menyimpan file yang Anda ekspor (CV, cadangan) ke folder Download. Anda memilih foto atau file satu per satu di pemilih bawaan Android, dan aplikasi hanya menerima itu. File yang dikirim aplikasi lain ke Sea Wolf ("Buka dengan") hanya diterima setelah Anda mengonfirmasi. Foto yang Anda bagikan ke Sea Wolf dari aplikasi lain ("Bagikan") dibuka di pemindai dokumen, dan tidak ada yang disimpan sampai Anda mengonfirmasi.</li>
@@ -633,7 +643,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <p>AI Sea Wolf bersifat opsional. Tidak ada yang dikirim sampai Anda membukanya dan mengirim sesuatu sendiri. Sebelum penggunaan pertama, aplikasi menunjukkan apa yang dikirim dan meminta Anda mengonfirmasi.</p>
 <p><b>Apa yang dikirim saat Anda menggunakan AI Sea Wolf</b></p>
 <ul>
-<li>pertanyaan Anda (teks, atau suara yang diubah menjadi teks di ponsel) dan foto yang Anda lampirkan (dikompresi di ponsel);</li>
+<li>pertanyaan Anda (teks, atau suara yang diubah menjadi teks oleh layanan pengenalan ucapan ponsel, lihat bagian 2) dan foto yang Anda lampirkan (dikompresi di ponsel);</li>
 <li>jabatan dan jenis kapal dari profil Anda, serta bahasa aplikasi;</li>
 <li>hingga 3 catatan "Teknis" dari catatan harian Anda yang sesuai dengan pertanyaan;</li>
 <li>teks pesan sebelumnya dalam obrolan AI Sea Wolf saat ini (bukan foto);</li>
@@ -655,7 +665,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <li>Saat aplikasi dibuka dan ada internet, aplikasi menghubungi server kami sekali: hanya ID instalasi acak dan versi aplikasi yang dikirim — meskipun Anda tidak memakai AI Sea Wolf. Ini untuk menghitung jumlah instalasi aktif; dihapus setelah 30 hari.</li>
 <li>Penghitung penggunaan untuk instalasi ini (jumlah permintaan per hari, volume data teknis) — untuk batas harian; dihapus setelah 30 hari.</li>
 <li>Hasil pemeriksaan Play Integrity untuk instalasi ini — diganti pada setiap pemeriksaan baru.</li>
-<li>Token notifikasi instalasi ini dan departemen yang Anda pilih — hanya untuk mengirim notifikasi; dihapus dengan “Hapus data saya di server” atau saat Google melaporkan token tidak berlaku (misalnya setelah aplikasi dihapus).</li>
+<li>Token notifikasi instalasi ini, departemen yang Anda pilih, jabatan, tipe kapal, dan masa layar Anda dalam tahun penuh — hanya untuk mengirim notifikasi (pertanyaan baru dikirim lebih dulu ke pelaut yang jabatan dan tipe kapalnya sesuai); dihapus dengan “Hapus data saya di server” atau saat Google melaporkan token tidak berlaku (misalnya setelah aplikasi dihapus).</li>
 <li>Fakta yang secara tegas Anda minta untuk diingat oleh AI Sea Wolf ("ingat: …") — sampai Anda menghapusnya di aplikasi atau menghapus data Anda di server.</li>
 <li>Jika Anda menekan 👍 atau 👎 dengan koreksi, pertanyaan, jawaban, dan koreksi tersebut disimpan untuk meningkatkan jawaban bagi semua pengguna, tanpa nama Anda.</li>
 <li><b>Pertanyaan pelaut:</b> pertanyaan yang Anda publikasikan dengan "Tanya pelaut", jawaban yang Anda kirim, dan foto terlampir disimpan di server dan dapat dilihat oleh semua pengguna Sea Wolf, tanpa nama Anda (hanya jabatan dan jenis kapal). Sebelum dipublikasikan, teks diperiksa secara otomatis; nomor telepon, email, nama, dan nomor dokumen disembunyikan. Anda dapat menghapus pertanyaan atau jawaban Anda kapan saja; jawaban yang dikonfirmasi oleh pelaut lain dapat tetap disimpan, tanpa nama Anda, dalam pengetahuan bersama AI Sea Wolf.</li>
@@ -694,7 +704,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <li>Foto dalam pesan dienkripsi sama seperti pesan: server kami hanya meneruskannya dalam bentuk terenkripsi dan menghapus masing-masing segera setelah terkirim. Server hanya menghitung berapa foto yang Anda kirim dalam sehari (tidak lebih dari 30).</li>
 <li>File dalam pesan (dokumen dari Sea Wolf atau file dari ponsel Anda, hingga 10 MB) dienkripsi di ponsel Anda dengan kunci terpisah yang dikirim ke rekan Anda hanya di dalam pesan terenkripsi. Server kami menyimpan file terenkripsi selama 30 hari, tidak dapat membacanya, dan hanya memberikannya kepada rekan Anda saat ia sendiri mengetuk “unduh”. Server hanya menghitung berapa file yang Anda kirim dalam sehari (tidak lebih dari 30). “Hapus data saya di server” juga menghapus file Anda. Reaksi pada pesan dikirim terenkripsi dengan cara yang sama.</li>
 <li>Nama, jabatan, dan kapal dari Kartu Anda dikirim otomatis ke rekan Anda dalam pesan terenkripsi, agar mereka memiliki data terbaru Anda. Salinan kecil foto dari Kartu Anda dikirim kepada mereka dengan cara yang sama.</li>
-<li>Saat Anda mengundang rekan lewat tautan atau kode, kartu nama Anda disimpan di server kami bersama kodenya. Setelah rekan menerima undangan, hanya nama Anda yang tersisa di server dan sisanya dihapus; jika tidak ada yang menerima, kartu dihapus setelah 30 hari. Siapa pun yang mengetahui kode dapat melihat kartu, jadi kirimkan hanya kepada orang yang Anda undang. “Hapus data saya di server” juga menghapus undangan Anda.</li>
+<li>Saat Anda mengundang rekan lewat tautan atau kode, kartu nama Anda disimpan di server kami bersama kodenya. Setelah rekan menerima undangan, hanya nama Anda yang tersisa di server dan sisanya dihapus; jika tidak ada yang menerima, kartu dihapus setelah 30 hari. Siapa pun yang mengetahui kode dapat melihat kartu, jadi kirimkan hanya kepada orang yang Anda undang. “Hapus data saya di server” juga menghapus undangan Anda. Tautan undangan membuka situs kami seawolfapp.com, yang mengarahkan orang tersebut ke Sea Wolf di Google Play bersama kode undangan; setelah dipasang, aplikasi membaca kode ini dari Google Play (Install Referrer) untuk membuka undangan. Tidak ada data lain yang dikirim.</li>
 <li>Hanya Anda yang melihat tanda «Rekan Anda» pada pertanyaan dan jawaban di Feed.</li>
 <li>“Hapus data saya di server” juga menghapus permintaan rekan Anda serta kartu atau pesan yang masih menunggu di server. Menghapus rekan menghapus percakapan dengannya di ponsel Anda. Sejak versi 0.3.24, menghapus rekan juga memutus hubungan di server kami bagi kedua pihak: kartu nama, kunci, pesan, dan file yang masih menunggu di sana dihapus, rekan itu tidak bisa lagi mengirim pesan kepada Anda dan melihat «Kalian bukan rekan lagi». Kartu nama Anda dan percakapan sebelumnya tetap ada di ponselnya. Selama 30 hari server menyimpan catatan siapa yang menghapus siapa, agar orang yang dihapus tidak bisa mengirim permintaan baru kepada Anda.</li>
 </ul>
@@ -713,8 +723,9 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 </article>
 <article lang="fil" data-lang="fil" hidden>
 <h1>Patakaran sa Privacy</h1>
-<p class="date">Epektibo mula 25 Nobyembre 2026 · Para sa Sea Wolf app para sa Android (app.seawolf.logbook)</p>
+<p class="date">Epektibo mula 11 Disyembre 2026 · Para sa Sea Wolf app para sa Android (app.seawolf.logbook)</p>
 <p class="note">Salin para sa kaginhawahan. Kung may pagkakaiba, ang bersyong English ang masusunod.</p>
+<p class="upd"><b>Ano ang nagbago noong 11 Disyembre 2026 (bersyon 0.3.38):</b> seksyon 2 — ang mikropono, at tinatayang lokasyon lamang; seksyon 3a — ginagamit ng voice input ang speech recognition service ng iyong phone, at itinatago kasama ng notification token ang iyong ranggo at uri ng barko; seksyon 3d — dumaraan sa aming website at Google Play ang mga link ng imbitasyon.</p>
 <p class="upd"><b>Ano ang nagbago noong 1 Disyembre 2026 (bersyon 0.3.24):</b> seksyon 3b — puwedeng maging «Tanong ng araw» ang tanong ng marino; seksyon 3d — ipinapadala sa iyong mga kasamahan ang maliit na kopya ng larawan mula sa iyong Card, at ang pagtanggal ng kasamahan ay tumatapos na sa ugnayan para sa inyong dalawa.</p>
 <p class="upd"><b>Ano ang nagbago noong 30 Nobyembre 2026 (bersyon 0.3.19):</b> seksyon 3d — mga file at reaksyon sa mensahe sa mga kasamahan.</p>
 <p class="upd"><b>Ano ang nagbago noong 28 Nobyembre 2026 (bersyon 0.3.15):</b> seksyon 3d — mga litrato sa mensahe, kusang naa-update ang pangalan, ranggo at barko ng kasamahan, imbitasyon gamit ang link o code.</p>
@@ -727,7 +738,8 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <h2>2. Mga pahintulot at ang widget</h2>
 <ul>
 <li><b>Camera</b> — kapag nag-scan ka lamang ng dokumento o QR code. Pinoproseso ang mga larawan sa phone at sine-save lamang kung pipiliin mong itago ang mga ito.</li>
-<li><b>Lokasyon</b> — kapag nag-tap ka lamang para itala ang posisyon ng barko, at habang bukas lamang ang app. Sa phone lamang naka-save ang posisyon. Hindi kailanman sinusubaybayan ng app ang lokasyon sa background.</li>
+<li><b>Mikropono</b> — kapag tinap mo lamang ang button ng mikropono para magdikta ng tanong o teksto. Ginagawang teksto ang pananalita ng speech recognition service ng iyong phone (kadalasan ang sa Google), na maaaring magproseso ng audio sa sarili nitong mga server ayon sa sarili nitong patakaran. Hindi nagre-record o nagtatago ng audio ang Sea Wolf; ang nabuong teksto lamang ang ginagamit.</li>
+<li><b>Lokasyon (tinatayang)</b> — kapag nag-tap ka lamang para itala ang posisyon ng barko, at habang bukas lamang ang app. Tinatayang lokasyon lamang ang hinihingi ng app. Sa phone lamang naka-save ang posisyon. Hindi kailanman sinusubaybayan ng app ang lokasyon sa background.</li>
 <li><b>Mga notification</b> — para paalalahanan ka sa mga dokumentong mag-e-expire, petsa ng sign-off, birthday at backup. Naka-iskedyul sa phone ang mga paalala.</li>
 <li><b>Biometrics</b> — kung bubuksan mo ang fingerprint lock, ang Android ang sumusuri ng fingerprint mo; hindi kailanman natatanggap ng app ang fingerprint data.</li>
 <li><b>Mga photo at file</b> – walang access ang app sa gallery o storage mo. Sa Android 9 at mas luma lamang ito humihingi ng storage permission, at para lamang i-save ang mga file na ine-export mo (CV, backup) sa Download folder. Ikaw ang pumipili ng mga photo o file sa sariling picker ng Android, at iyon lamang ang natatanggap ng app. Ang mga file na ipinapadala ng ibang app sa Sea Wolf ("Open with") ay tinatanggap lamang pagkatapos mong kumpirmahin. Ang mga photo na ibinabahagi mo sa Sea Wolf mula sa ibang app ("Share") ay nagbubukas sa document scanner, at walang sine-save hangga't hindi mo kinukumpirma.</li>
@@ -746,7 +758,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <p>Opsyonal ang Sea Wolf AI. Walang ipinapadala hangga't hindi mo ito binubuksan at ikaw mismo ang nagpapadala ng isang bagay. Bago ang unang paggamit, ipinapakita ng app kung ano ang ipinapadala at hinihiling sa iyong kumpirmahin ito.</p>
 <p><b>Ano ang ipinapadala kapag ginagamit mo ang Sea Wolf AI</b></p>
 <ul>
-<li>ang tanong mo (teksto, o boses na ginawang teksto sa phone) at ang mga photo na inilalakip mo (kino-compress sa phone);</li>
+<li>ang tanong mo (teksto, o boses na ginawang teksto ng speech recognition service ng phone, tingnan ang seksyon 2) at ang mga photo na inilalakip mo (kino-compress sa phone);</li>
 <li>ang ranggo mo at uri ng barko mula sa profile mo, at ang wika ng app;</li>
 <li>hanggang 3 sa mga "Teknikal" na tala mo sa logbook na tugma sa tanong;</li>
 <li>ang teksto ng mga naunang mensahe sa kasalukuyang chat sa Sea Wolf AI (hindi ang mga photo);</li>
@@ -768,7 +780,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <li>Kapag binuksan ang app at may internet, isang beses itong kumokonekta sa aming server: ang random na ID ng installation at bersyon ng app lang ang ipinapadala — kahit hindi mo ginagamit ang Sea Wolf AI. Ginagamit ito para bilangin ang mga aktibong installation; binubura pagkalipas ng 30 araw.</li>
 <li>Mga usage counter para sa installation na ito (bilang ng request bawat araw, dami ng teknikal na data) — para sa mga daily limit; binubura pagkalipas ng 30 araw.</li>
 <li>Ang resulta ng Play Integrity check para sa installation na ito — pinapalitan sa bawat bagong check.</li>
-<li>Ang notification token ng installation na ito at ang mga departamentong pinili mo — para lang magpadala ng notification; binubura gamit ang “Burahin ang data ko sa server” o kapag sinabi ng Google na hindi na valid ang token (halimbawa, matapos alisin ang app).</li>
+<li>Ang notification token ng installation na ito, ang mga departamentong pinili mo, ang iyong ranggo, uri ng barko at buong taon ng karanasan sa dagat — para lang magpadala ng notification (ipinapadala muna ang bagong tanong sa mga marinong angkop ang ranggo at uri ng barko); binubura gamit ang “Burahin ang data ko sa server” o kapag sinabi ng Google na hindi na valid ang token (halimbawa, matapos alisin ang app).</li>
 <li>Mga impormasyong tahasan mong hiniling na tandaan ng Sea Wolf AI ("tandaan: …") — hanggang burahin mo ang mga ito sa app o burahin ang data mo sa server.</li>
 <li>Kung pipindutin mo ang 👍 o 👎 na may koreksyon, itinatago ang tanong, sagot at koreksyon para mapahusay ang mga sagot para sa lahat ng user, nang wala ang pangalan mo.</li>
 <li><b>Mga tanong ng mga seaman:</b> ang tanong na inilalathala mo gamit ang "Tanungin ang mga marino", ang mga sagot na ipino-post mo, at ang mga nakalakip na photo ay iniimbak sa server at nakikita ng lahat ng user ng Sea Wolf, nang wala ang pangalan mo (ranggo at uri ng barko lamang). Bago ilathala, awtomatikong sinusuri ang teksto; itinatago ang mga numero ng phone, e-mail, pangalan at numero ng dokumento. Puwede mong burahin ang tanong o sagot mo anumang oras; ang mga sagot na kinumpirma ng ibang seaman ay maaaring manatili, nang wala ang pangalan mo, sa pinagsasaluhang kaalaman ng Sea Wolf AI.</li>
@@ -807,7 +819,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <li>Naka-encrypt ang mga litrato sa mensahe gaya ng mga mensahe: ipinapasa lang ito ng aming server nang naka-encrypt at binubura agad kapag naihatid na. Binibilang lang ng server kung ilang litrato ang ipinadala mo sa isang araw (hindi hihigit sa 30).</li>
 <li>Ang mga file sa mensahe (mga dokumento mula sa Sea Wolf o file mula sa iyong telepono, hanggang 10 MB) ay naka-encrypt sa iyong telepono gamit ang hiwalay na susi na ipinapadala sa iyong kasamahan sa loob lang ng naka-encrypt na mensahe. Itinatago ng aming server ang naka-encrypt na file nang 30 araw, hindi ito nababasa, at ibinibigay lang sa iyong kasamahan kapag siya mismo ang nag-tap ng “i-download”. Binibilang lang ng server kung ilang file ang ipinadala mo sa isang araw (hindi hihigit sa 30). Binubura rin ng “Burahin ang data ko sa server” ang iyong mga file. Ang mga reaksyon sa mensahe ay ipinapadala rin nang naka-encrypt.</li>
 <li>Kusang ipinapadala sa iyong mga kasamahan ang pangalan, ranggo at barko mula sa iyong Card sa isang naka-encrypt na mensahe, para nasa kanila ang pinakabago mong detalye. Sa parehong paraan, ipinapadala rin sa kanila ang maliit na kopya ng larawan mula sa iyong Card.</li>
-<li>Kapag nag-imbita ka ng kasamahan gamit ang link o code, nakaimbak sa aming server ang visiting card mo kasama ang code. Kapag tinanggap na ng kasamahan, pangalan mo lang ang natitira sa server at binubura ang iba; kung walang tumanggap, binubura ang card pagkalipas ng 30 araw. Makikita ng sinumang nakakaalam ng code ang card, kaya ipadala ito sa taong iniimbitahan mo lang. Binubura rin ng “Burahin ang data ko sa server” ang iyong mga imbitasyon.</li>
+<li>Kapag nag-imbita ka ng kasamahan gamit ang link o code, nakaimbak sa aming server ang visiting card mo kasama ang code. Kapag tinanggap na ng kasamahan, pangalan mo lang ang natitira sa server at binubura ang iba; kung walang tumanggap, binubura ang card pagkalipas ng 30 araw. Makikita ng sinumang nakakaalam ng code ang card, kaya ipadala ito sa taong iniimbitahan mo lang. Binubura rin ng “Burahin ang data ko sa server” ang iyong mga imbitasyon. Binubuksan ng link ng imbitasyon ang aming website na seawolfapp.com, na nagdadala sa tao sa Sea Wolf sa Google Play kasama ang code ng imbitasyon; pagkatapos i-install, binabasa ng app ang code na ito mula sa Google Play (Install Referrer) para buksan ang imbitasyon. Wala nang ibang ipinapadala.</li>
 <li>Ikaw lang ang nakakakita ng markang «Kasamahan mo» sa mga tanong at sagot sa Feed.</li>
 <li>Binubura rin ng “Burahin ang data ko sa server” ang iyong mga kahilingan sa kasamahan at ang mga card o mensaheng naghihintay pa sa server. Ang pagtanggal ng kasamahan ay nagbubura ng usapan ninyo sa iyong telepono. Mula bersyon 0.3.24, tinatapos din ng pagtanggal ng kasamahan ang ugnayan sa aming server para sa inyong dalawa: binubura ang mga card, susi, mensahe at file na naghihintay pa roon, hindi ka na niya mapapadalhan ng mensahe at makikita niya ang «Hindi na kayo magkasamahan». Nananatili sa kanyang telepono ang iyong card at ang dati ninyong usapan. Sa loob ng 30 araw, nag-iingat ang server ng tala kung sino ang nagtanggal kanino, para hindi ka na mapadalhan ng bagong kahilingan ng tinanggal.</li>
 </ul>
@@ -826,8 +838,9 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 </article>
 <article lang="hi" data-lang="hi" hidden>
 <h1>गोपनीयता नीति</h1>
-<p class="date">लागू तिथि: 25 नवंबर 2026 · Android के लिए Sea Wolf ऐप (app.seawolf.logbook) पर लागू</p>
+<p class="date">लागू तिथि: 11 दिसंबर 2026 · Android के लिए Sea Wolf ऐप (app.seawolf.logbook) पर लागू</p>
 <p class="note">यह अनुवाद सुविधा के लिए है। किसी भी अंतर की स्थिति में अंग्रेज़ी संस्करण मान्य होगा।</p>
+<p class="upd"><b>11 दिसंबर 2026 को क्या बदला (संस्करण 0.3.38):</b> खंड 2 — माइक्रोफ़ोन, और लोकेशन केवल अनुमानित; खंड 3a — आवाज़ से इनपुट फ़ोन की स्पीच रिकग्निशन सेवा से होता है, और सूचना टोकन के साथ आपका पद और जहाज़ का प्रकार रखा जाता है; खंड 3d — निमंत्रण लिंक हमारी वेबसाइट और Google Play से होकर जाते हैं।</p>
 <p class="upd"><b>1 दिसंबर 2026 को क्या बदला (संस्करण 0.3.24):</b> खंड 3b — किसी नाविक का सवाल «आज का सवाल» बन सकता है; खंड 3d — आपके कार्ड की फ़ोटो की छोटी प्रति सहकर्मियों को जाती है, और किसी सहकर्मी को हटाने पर अब संबंध दोनों तरफ़ से खत्म हो जाता है।</p>
 <p class="upd"><b>30 नवंबर 2026 को क्या बदला (संस्करण 0.3.19):</b> खंड 3d — सहकर्मियों के साथ संदेशों में फ़ाइलें और प्रतिक्रियाएँ।</p>
 <p class="upd"><b>28 नवंबर 2026 को क्या बदला (संस्करण 0.3.15):</b> खंड 3d — संदेशों में फ़ोटो, सहकर्मी का नाम, पद और जहाज़ अपने-आप अपडेट, लिंक या कोड से निमंत्रण।</p>
@@ -840,7 +853,8 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <h2>2. अनुमतियाँ और विजेट</h2>
 <ul>
 <li><b>कैमरा</b> — केवल तब, जब आप कोई डॉक्यूमेंट या QR कोड स्कैन करते हैं। तस्वीरें फ़ोन पर ही प्रोसेस होती हैं और तभी सेव होती हैं जब आप उन्हें रखना चुनें।</li>
-<li><b>लोकेशन</b> — केवल तब, जब आप जहाज़ की पोज़िशन दर्ज करने के लिए टैप करते हैं, और केवल तब तक, जब तक ऐप खुला है। पोज़िशन केवल फ़ोन पर सेव होती है। ऐप कभी बैकग्राउंड में लोकेशन ट्रैक नहीं करता।</li>
+<li><b>माइक्रोफ़ोन</b> — केवल तब, जब आप कोई सवाल या टेक्स्ट बोलकर लिखवाने के लिए माइक्रोफ़ोन बटन टैप करते हैं। आवाज़ को टेक्स्ट में आपके फ़ोन की स्पीच रिकग्निशन सेवा (आमतौर पर Google की) बदलती है, जो अपनी नीति के अनुसार ऑडियो को अपने सर्वर पर प्रोसेस कर सकती है। Sea Wolf ऑडियो रिकॉर्ड या सेव नहीं करता; केवल बना हुआ टेक्स्ट इस्तेमाल होता है।</li>
+<li><b>लोकेशन (अनुमानित)</b> — केवल तब, जब आप जहाज़ की पोज़िशन दर्ज करने के लिए टैप करते हैं, और केवल तब तक, जब तक ऐप खुला है। ऐप केवल अनुमानित लोकेशन माँगता है। पोज़िशन केवल फ़ोन पर सेव होती है। ऐप कभी बैकग्राउंड में लोकेशन ट्रैक नहीं करता।</li>
 <li><b>नोटिफ़िकेशन</b> — एक्सपायर होने वाले डॉक्यूमेंट्स, sign-off की तारीख़, जन्मदिन और बैकअप की याद दिलाने के लिए। रिमाइंडर फ़ोन पर ही शेड्यूल होते हैं।</li>
 <li><b>बायोमेट्रिक</b> — अगर आप फ़िंगरप्रिंट लॉक चालू करते हैं, तो Android आपका फ़िंगरप्रिंट जाँचता है; ऐप को कभी फ़िंगरप्रिंट डेटा नहीं मिलता।</li>
 <li><b>फ़ोटो और फ़ाइलें</b> – ऐप को आपकी गैलरी या स्टोरेज तक पहुँच नहीं है। केवल Android 9 और पुराने संस्करणों पर यह स्टोरेज अनुमति माँगता है, और केवल आपकी एक्सपोर्ट की गई फ़ाइलें (CV, बैकअप) Download फ़ोल्डर में सेव करने के लिए। आप Android के अपने पिकर में एक-एक फ़ोटो या फ़ाइल चुनते हैं, और ऐप को केवल वही मिलती हैं। दूसरा ऐप Sea Wolf को जो फ़ाइलें भेजता है ("Open with"), वे आपकी पुष्टि के बाद ही ली जाती हैं। दूसरे ऐप से Sea Wolf में शेयर की गई फ़ोटो ("Share") डॉक्यूमेंट स्कैनर में खुलती हैं, और आपकी पुष्टि के बिना कुछ भी सेव नहीं होता।</li>
@@ -859,7 +873,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <p>Sea Wolf AI वैकल्पिक है। जब तक आप इसे खोलकर ख़ुद कुछ नहीं भेजते, तब तक कुछ भी नहीं भेजा जाता। पहली बार उपयोग से पहले ऐप दिखाता है कि क्या भेजा जाता है और आपसे पुष्टि माँगता है।</p>
 <p><b>Sea Wolf AI का उपयोग करने पर क्या भेजा जाता है</b></p>
 <ul>
-<li>आपका प्रश्न (टेक्स्ट, या फ़ोन पर ही टेक्स्ट में बदली गई आवाज़) और आपके द्वारा जोड़ी गई फ़ोटो (फ़ोन पर कंप्रेस की गई);</li>
+<li>आपका प्रश्न (टेक्स्ट, या फ़ोन की स्पीच रिकग्निशन सेवा द्वारा टेक्स्ट में बदली गई आवाज़, खंड 2 देखें) और आपके द्वारा जोड़ी गई फ़ोटो (फ़ोन पर कंप्रेस की गई);</li>
 <li>आपकी प्रोफ़ाइल से आपकी रैंक और जहाज़ का प्रकार, और ऐप की भाषा;</li>
 <li>लॉगबुक के आपके "तकनीकी" नोट्स में से अधिकतम 3, जो प्रश्न से मेल खाते हों;</li>
 <li>मौजूदा Sea Wolf AI चैट के पिछले संदेशों का टेक्स्ट (फ़ोटो नहीं);</li>
@@ -881,7 +895,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <li>ऐप खुलने पर, अगर इंटरनेट है, तो वह हमारे सर्वर से एक बार जुड़ता है: केवल इंस्टॉलेशन का रैंडम पहचानकर्ता और ऐप का संस्करण भेजा जाता है — भले ही आप Sea Wolf AI का उपयोग न करें। इससे हम सक्रिय इंस्टॉलेशन गिनते हैं; 30 दिनों बाद हटा दिया जाता है।</li>
 <li>इस इंस्टॉलेशन के उपयोग काउंटर (प्रति दिन अनुरोधों की संख्या, तकनीकी डेटा की मात्रा) — दैनिक सीमाओं के लिए; 30 दिन बाद हटा दिए जाते हैं।</li>
 <li>इस इंस्टॉलेशन के लिए Play Integrity जाँच का परिणाम — हर नई जाँच पर बदल दिया जाता है।</li>
-<li>इस इंस्टॉलेशन का सूचना टोकन और आपके चुने हुए विभाग — केवल आपको सूचनाएँ भेजने के लिए; “सर्वर पर मेरा डेटा हटाएँ” से या जब Google बताए कि टोकन अमान्य है (जैसे ऐप हटाने के बाद), तब हटा दिया जाता है।</li>
+<li>इस इंस्टॉलेशन का सूचना टोकन, आपके चुने हुए विभाग, आपका पद, जहाज़ का प्रकार और समुद्री अनुभव के पूरे वर्ष — केवल आपको सूचनाएँ भेजने के लिए (नया सवाल पहले उन नाविकों को जाता है जिनका पद और जहाज़ का प्रकार उससे मेल खाता है); “सर्वर पर मेरा डेटा हटाएँ” से या जब Google बताए कि टोकन अमान्य है (जैसे ऐप हटाने के बाद), तब हटा दिया जाता है।</li>
 <li>वे तथ्य, जिन्हें याद रखने के लिए आप Sea Wolf AI से स्पष्ट रूप से कहते हैं ("याद रखें: …") — जब तक आप उन्हें ऐप में न हटा दें या सर्वर पर अपना डेटा न मिटा दें।</li>
 <li>अगर आप सुधार के साथ 👍 या 👎 दबाते हैं, तो प्रश्न, जवाब और सुधार सभी उपयोगकर्ताओं के लिए जवाब बेहतर बनाने हेतु आपके नाम के बिना रखे जाते हैं।</li>
 <li><b>नाविकों के प्रश्न:</b> "नाविकों से पूछो" से प्रकाशित किया गया आपका प्रश्न, आपके पोस्ट किए गए जवाब और जोड़ी गई फ़ोटो सर्वर पर संग्रहीत होते हैं और Sea Wolf के सभी उपयोगकर्ताओं को आपके नाम के बिना दिखते हैं (केवल रैंक और जहाज़ का प्रकार)। प्रकाशन से पहले टेक्स्ट की स्वचालित रूप से जाँच की जाती है; फ़ोन नंबर, ई-मेल, नाम और डॉक्यूमेंट नंबर छिपा दिए जाते हैं। आप अपना प्रश्न या जवाब कभी भी हटा सकते हैं; दूसरे नाविकों द्वारा पुष्टि किए गए जवाब आपके नाम के बिना Sea Wolf AI के साझा ज्ञान में रह सकते हैं।</li>
@@ -920,7 +934,7 @@ article p,article li{color:var(--ink)}article ul{padding-left:22px}article li{ma
 <li>संदेशों में फ़ोटो भी संदेशों की तरह एन्क्रिप्ट होती हैं: हमारा सर्वर उन्हें सिर्फ़ एन्क्रिप्टेड रूप में आगे भेजता है और पहुँचते ही हर फ़ोटो हटा देता है। सर्वर केवल यह गिनता है कि आपने एक दिन में कितनी फ़ोटो भेजीं (30 से अधिक नहीं)।</li>
 <li>संदेशों में फ़ाइलें (Sea Wolf से दस्तावेज़ या आपके फ़ोन की फ़ाइलें, 10 MB तक) आपके फ़ोन पर एक अलग कुंजी से एन्क्रिप्ट होती हैं, जो सहकर्मी को सिर्फ़ एन्क्रिप्टेड संदेश के अंदर जाती है। हमारा सर्वर एन्क्रिप्टेड फ़ाइल 30 दिन रखता है, उसे पढ़ नहीं सकता और सिर्फ़ आपके सहकर्मी को देता है, जब वह ख़ुद “डाउनलोड” दबाए। सर्वर सिर्फ़ यह गिनता है कि आपने एक दिन में कितनी फ़ाइलें भेजीं (30 से ज़्यादा नहीं)। “सर्वर पर मेरा डेटा मिटाएँ” आपकी फ़ाइलें भी मिटा देता है। संदेशों पर प्रतिक्रियाएँ भी इसी तरह एन्क्रिप्टेड भेजी जाती हैं।</li>
 <li>आपके कार्ड से नाम, पद और जहाज़ एन्क्रिप्टेड संदेश में अपने-आप आपके सहकर्मियों को जाते हैं, ताकि उनके पास आपकी ताज़ा जानकारी रहे। इसी तरह आपके कार्ड की फ़ोटो की एक छोटी प्रति भी उन्हें जाती है।</li>
-<li>जब आप किसी सहकर्मी को लिंक या कोड से बुलाते हैं, तो आपका विज़िटिंग कार्ड कोड के साथ हमारे सर्वर पर रखा जाता है। सहकर्मी के स्वीकार करते ही सर्वर पर केवल आपका नाम रहता है और बाकी मिटा दिया जाता है; अगर कोई स्वीकार न करे, तो कार्ड 30 दिन बाद मिटा दिया जाता है। कोड जानने वाला कोई भी कार्ड देख सकता है, इसलिए इसे केवल उसी को भेजें जिसे आप बुला रहे हैं। “सर्वर पर मेरा डेटा हटाएँ” आपके निमंत्रण भी हटाता है।</li>
+<li>जब आप किसी सहकर्मी को लिंक या कोड से बुलाते हैं, तो आपका विज़िटिंग कार्ड कोड के साथ हमारे सर्वर पर रखा जाता है। सहकर्मी के स्वीकार करते ही सर्वर पर केवल आपका नाम रहता है और बाकी मिटा दिया जाता है; अगर कोई स्वीकार न करे, तो कार्ड 30 दिन बाद मिटा दिया जाता है। कोड जानने वाला कोई भी कार्ड देख सकता है, इसलिए इसे केवल उसी को भेजें जिसे आप बुला रहे हैं। “सर्वर पर मेरा डेटा हटाएँ” आपके निमंत्रण भी हटाता है। निमंत्रण लिंक हमारी वेबसाइट seawolfapp.com खोलता है, जो व्यक्ति को निमंत्रण कोड के साथ Google Play में Sea Wolf तक ले जाती है; इंस्टॉल होने के बाद ऐप निमंत्रण खोलने के लिए यह कोड Google Play (Install Referrer) से पढ़ता है। और कुछ नहीं भेजा जाता।</li>
 <li>फ़ीड में सवालों और जवाबों पर «आपके सहकर्मी» निशान केवल आप देखते हैं।</li>
 <li>“सर्वर पर मेरा डेटा हटाएँ” आपके सहकर्मी अनुरोध और सर्वर पर अभी प्रतीक्षा कर रहे कार्ड या संदेश भी हटाता है। किसी सहकर्मी को हटाने से आपके फ़ोन पर उसके साथ की बातचीत हट जाती है। संस्करण 0.3.24 से किसी सहकर्मी को हटाने पर हमारे सर्वर पर भी आप दोनों का संबंध खत्म हो जाता है: वहाँ प्रतीक्षा कर रहे विज़िटिंग कार्ड, कुंजियाँ, संदेश और फ़ाइलें हटा दी जाती हैं, वह सहकर्मी अब आपको संदेश नहीं भेज सकता और उसे «अब आप सहकर्मी नहीं हैं» दिखता है। आपका विज़िटिंग कार्ड और पिछली बातचीत उसके फ़ोन पर बनी रहती है। 30 दिनों तक सर्वर यह नोट रखता है कि किसने किसे हटाया, ताकि हटाया गया व्यक्ति आपको नया अनुरोध न भेज सके।</li>
 </ul>
